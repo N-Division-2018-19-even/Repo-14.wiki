@@ -19,7 +19,11 @@ Virtual reality (VR) is an interactive computer-generated experience taking plac
 ## 3.DIY projects
 We get several DIY projects on gaming which we can modify it in our own way.
 
-Replica of flappy bird- https://www.youtube.com/watch?v=jPU4iv378ig
+1.Replica of flappy bird- https://www.youtube.com/watch?v=jPU4iv378ig
+
+![ghjg](https://user-images.githubusercontent.com/46956680/52073530-c0756600-25ad-11e9-8ad8-82d7aabca63c.jpg)
+
+2.Gesture controlled gaming- https://www.youtube.com/watch?v=adwKnxZMPH0
 
 
 
