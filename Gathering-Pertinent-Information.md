@@ -44,25 +44,34 @@ Yes,we have gone through several DIY projects on gaming which we can modify it i
 ### 1. Arduino:
 * Arduino is an open-source hardware and software company, project and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control both physically and digitally.
 * It consists of both a physical programmable circuit board (often referred to as a microcontroller) and a piece of software,that runs on your computer, used to write and upload computer code to the physical board.
+![rduino](https://user-images.githubusercontent.com/46956680/52080537-04706700-25be-11e9-8e86-38c06403dad5.jpg)
 ### 2. Battery:
 * An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars. When a battery is supplying electric power, its positive terminal is the cathode and its negative terminal is the anode.
+![battery](https://user-images.githubusercontent.com/46956680/52080591-2bc73400-25be-11e9-97ec-31d555fb0a0e.jpg)
+  
 ### 3. Actuators:
 * It is responsible for MOVING and CONTROLLING a mechanism.
 *It is operated by a source of energy ,typically ELECTRIC-CURRENT/ HYDRAULIC FLUID PRESSURE/PNEUMATIC PRESSURE and converts that energy into motion.
+
+![actuaters](https://user-images.githubusercontent.com/46956680/52080627-413c5e00-25be-11e9-8f21-b4736fbfeed1.jpg)
+
 ### 4. DC Motors:
 *It is any class of rotatory electrical device that converts Direct current (electrical energy) into Mechanical energy.
-*Its working principle is that, Whenever a current carrying conductor is placed in Magnetic field, it experiences a Mechanical force. 
+*Its working principle is that, Whenever a current carrying conductor is placed in Magnetic field, it experiences a Mechanical force.
+![dc](https://user-images.githubusercontent.com/46956680/52080695-6df07580-25be-11e9-923d-656f182eb728.jpg) 
 ### 5. Manipulator Linkage:
 * It is a type of actuator
 * It is a set of links connected by joints.
 * It performs several tasks such as PICKING AND PLACING OBJECTS.
 * It drives mechanism of MOVEMENT or ROTATION or SLINDING of links.
+
 ### 6. Remote control:
 * It basically has two parts TRANSMITTER and RECEIVER.
 * TRANSMITTER combines the information signal to be carried with the radio frequency signal which generates the radio waves (carrier signal) . i.e. called MODULATION.
 * RECEIVER receives the carrier signal transmitted by the Transmitter and performs the action as instructed to it.
 ### 7. Sensors:
 * Sensor is a device, module, or subsystem whose purpose is to detect events or changes in its environment and send the information to other electronics, frequently a computer processor. A sensor is always used with other electronics.
+![sensors](https://user-images.githubusercontent.com/46956680/52080779-9a0bf680-25be-11e9-94c8-e4b88e568fe6.jpg)
 ## Mechanical components:-
 ### 8. Metal/fibre sheet:
 * It is used to make chassis of the machine in order to get a proper frame or dimension.
