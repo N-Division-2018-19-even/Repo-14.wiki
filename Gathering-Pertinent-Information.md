@@ -15,8 +15,9 @@ An arcade game or coin-op is a coin-operated entertainment machine typically ins
 ### 3.Virtual reality games:
 This is the latest technology in the field of gaming platforms.
 Virtual reality (VR) is an interactive computer-generated experience taking place within a simulated environment. It incorporates mainly auditory and visual feedback, but may also allow other types of sensory feedback like haptic. This immersive environment can be similar to the real world or it can be fantastical. Augmented reality systems may also be considered a form of VR that layers virtual information over a live camera feed into a headset or through a smartphone or tablet device giving the user the ability to view three-dimensional images.
-
-## 3.Have you gone through any DIY projects?
+ 
+## 3.DIY projects
+We get several DIY projects on gaming which we can modify it in our own way.
 
 
 
