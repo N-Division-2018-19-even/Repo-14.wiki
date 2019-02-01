@@ -95,11 +95,22 @@ Yes,we have gone through several DIY projects on gaming which we can modify it i
 ## 5. What direct solutions are available for the need statements given for you? 
 These are the following gaming platforms solutions through one can find entertainment:
 1. Games in malls:
-One can find several games for entertainment purposes in a mall.It is one of the major solutions and can play different types of games in a day and still not be bored and one can find people of different age groups in gaming zone of malls
+
+One can find several games for entertainment purposes in a mall.It is one of the major solutions and can play different types of games in a day and still not be bored and one can find people of different age groups in gaming zone of malls. 
+
+![](https://i.redd.it/nbpc8nlzv5uz.jpg)
+
 2.Arcade games:
+
 An arcade game is a game machine typically found in public places like malls, restaurants and amusement arcades, and is usually coin operated. Arcade games are usually video games, pinball machines or electromechanical games. The late 1970s through the 1980s was the golden age of the arcade games. [16]
-2.Video games:
+
+![](https://images-na.ssl-images-amazon.com/images/I/51QZi5dnAiL._SX425_.jpg)
+
+3.Video games:
+
 A video game is an electronic game that involves interaction with a user interface to generate visual feedback on a two- or three-dimensional video display device such as a TV screen, virtual reality headset or computer monitor. Since the 1980s, video games have become an increasingly important part of the entertainment industry, and whether they are also a form of art is a matter of dispute.The craze for video games among youngsters is never ending. [17]
+
+![](https://www.gannett-cdn.com/media/2018/05/22/USATODAY/USATODAY/636625869344927495-iStock-133425591.jpg?quality=10)
 
 ## 6.
 ## References:-
