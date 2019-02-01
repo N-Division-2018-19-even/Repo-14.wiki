@@ -115,8 +115,8 @@ A video game is an electronic game that involves interaction with a user interfa
 ## 6.
 ## References:-
 *  1-https://tabcorpgaming.com.au/ \
-*  2-[video game machine]https://en.wikipedia.org/wiki/Video_game \
-*  3-[arcade game machine]https://en.wikipedia.org/wiki/Arcade_game \
+*  2-https://en.wikipedia.org/wiki/Video_game \
+*  3-https://en.wikipedia.org/wiki/Arcade_game \
 *  4-https://en.wikipedia.org/wiki/Virtual_reality \
 *  5-https://www.techopedia.com/definition/1903/arcade-game
 *  6-https://en.wikipedia.org/wiki/Video_game
