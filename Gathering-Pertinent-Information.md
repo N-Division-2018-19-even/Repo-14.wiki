@@ -114,12 +114,14 @@ A video game is an electronic game that involves interaction with a user interfa
 
 ## 6. What is the cost estimation for the existing solution?
 
-* The cost of existing solutions such as
+ The cost of existing solutions such as
 
 1. Arcade game machine starts from Rs.2000. On an average it costs Rs.3000 .
+
 https://www.jabong.com/Red-5-Slot-Machine-3415361.htm?utm_source=google&utm_medium=SEM_Non_Brand&utm_campaign=%5BS%5BPLA_Shopping%5D%5D%3A%20Catch_All&utm_content=Sem_Non_Brand&gclid=EAIaIQobChMIure2ptmZ4AIVDRWPCh1b_APnEAYYASABEgLig_D_BwE
 
 2. Video games like Xbox,Playstation and nintendo  starts from Rs.20000 .
+
 https://www.amazon.in/video-games/b?ie=UTF8&node=976460031
 
 
