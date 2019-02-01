@@ -112,16 +112,32 @@ A video game is an electronic game that involves interaction with a user interfa
 
 ![](https://www.gannett-cdn.com/media/2018/05/22/USATODAY/USATODAY/636625869344927495-iStock-133425591.jpg?quality=10)
 
-## 6.⦁	What is the cost estimation for the existing solution?
+## 6. What is the cost estimation for the existing solution?
 
 * The cost of existing solutions such as
-1.Arcade game machine starts from Rs.2000. On an average it costs Rs.3000 .
 
-2.Video games like Xbox,Playstation and nintendo  starts from Rs.20000 .
+1. Arcade game machine starts from Rs.2000. On an average it costs Rs.3000 .
+https://www.jabong.com/Red-5-Slot-Machine-3415361.htm?utm_source=google&utm_medium=SEM_Non_Brand&utm_campaign=%5BS%5BPLA_Shopping%5D%5D%3A%20Catch_All&utm_content=Sem_Non_Brand&gclid=EAIaIQobChMIure2ptmZ4AIVDRWPCh1b_APnEAYYASABEgLig_D_BwE
+
+2. Video games like Xbox,Playstation and nintendo  starts from Rs.20000 .
+https://www.amazon.in/video-games/b?ie=UTF8&node=976460031
+
 
 ## References:-
 Example 1-https://tabcorpgaming.com.au/ \
 Example 2-https://en.wikipedia.org/wiki/Video_game \
-Example 3-https://en.wikipedia.org/wiki/Virtual_reality \
-Example 5-https://www.techopedia.com/definition/1903/arcade-game \
-Example 6-https://en.wikipedia.org/wiki/Video_game
+Example 3-https://en.wikipedia.org/wiki/Arcade_game \
+Example 4-https://en.wikipedia.org/wiki/Virtual_reality \
+Example 5-https://en.wikipedia.org/wiki/Arduino \
+Example 6-https://en.wikipedia.org/wiki/Electric_battery \
+Example 7-https://en.wikipedia.org/wiki/Actuator \
+Example 8-https://en.wikipedia.org/wiki/DC_motor \
+Example 9-https://en.wikipedia.org/wiki/Manipulator_(device) \
+Example 10-https://en.wikipedia.org/wiki/Remote_sensing \
+Example 11-https://en.wikipedia.org/wiki/Sensor \
+Example 12-https://en.wikipedia.org/wiki/Nuts_and_Bolts \
+Example 13-https://en.wikipedia.org/wiki/Propeller \
+Example 14-https://en.wikipedia.org/wiki/Mower \
+Example 15-https://en.wikipedia.org/wiki/Ripper \
+Example 16-https://www.techopedia.com/definition/1903/arcade-game \
+Example 17-https://en.wikipedia.org/wiki/Video_game
