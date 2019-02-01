@@ -20,6 +20,21 @@ Madhu Asundi
 | 9  | Do you want it to be handled easily or do you want interact more?       | OBJECTIVE |
 
 
+## SOME OF THE OBSERVATIONS FROM THE LITERATURE SURVEY
+
+|sl.n|     OBSERVATION FROM SURVEY                                                                     | REQUIREMENTS  |
+|----|-------------------------------------------------------------------------------------------------|---------------|
+|1   | Weight and the size of the machine based on the the fact that it should portable                | The machine weight should not exceed 5Kg. |
+| 2  | Considering that The machine should be available for all age groups                             | Must be made suitable for age group between 6 to 60 |
+| 3  |Based on the price for the alternate products available in the market and the feature's available|Cost of the machine should not exceed 6000 rupees. |
+| 4  | Based on the place and frequency and time of use of the machine                                 | The machine should be fast and it must have option of multiplayer  |
+| 5  |Considering the interaction of the machine with the user                                         |  The machine should be completely automatic |
+
+
+
+
+
+
 
 
 
