@@ -58,7 +58,7 @@ Yes,we have gone through several DIY projects on gaming which we can modify it i
 *It is operated by a source of energy ,typically ELECTRIC-CURRENT/ HYDRAULIC FLUID PRESSURE/PNEUMATIC PRESSURE and converts that energy into motion. [7]
 
 ![actuaters](https://user-images.githubusercontent.com/46956680/52080627-413c5e00-25be-11e9-8f21-b4736fbfeed1.jpg)
-
+* 
 ### 4. DC Motors:
 *It is any class of rotatory electrical device that converts Direct current (electrical energy) into Mechanical energy.
 *Its working principle is that, Whenever a current carrying conductor is placed in Magnetic field, it experiences a Mechanical force. [8]
@@ -114,20 +114,9 @@ A video game is an electronic game that involves interaction with a user interfa
 
 ## 6.
 ## References:-
-Example 1-https://tabcorpgaming.com.au/ \
-Example 2-https://en.wikipedia.org/wiki/Video_game \
-Example 3-https://en.wikipedia.org/wiki/Arcade_game \
-Example 4-https://en.wikipedia.org/wiki/Virtual_reality \
-Example 5-https://en.wikipedia.org/wiki/Arduino \
-Example 6-https://en.wikipedia.org/wiki/Electric_battery \
-Example 7-https://en.wikipedia.org/wiki/Actuator \
-Example 8-https://en.wikipedia.org/wiki/DC_motor \
-Example 9-https://en.wikipedia.org/wiki/Manipulator_(device) \
-Example 10-https://en.wikipedia.org/wiki/Remote_sensing \
-Example 11-https://en.wikipedia.org/wiki/Sensor \
-Example 12-https://en.wikipedia.org/wiki/Nuts_and_Bolts \
-Example 13-https://en.wikipedia.org/wiki/Propeller \
-Example 14-https://en.wikipedia.org/wiki/Mower \
-Example 15-https://en.wikipedia.org/wiki/Ripper \
-Example 16-https://www.techopedia.com/definition/1903/arcade-game \
-Example 17-https://en.wikipedia.org/wiki/Video_game
+*  1-https://tabcorpgaming.com.au/ \
+*  2-[video game machine]https://en.wikipedia.org/wiki/Video_game \
+*  3-[arcade game machine]https://en.wikipedia.org/wiki/Arcade_game \
+*  4-https://en.wikipedia.org/wiki/Virtual_reality \
+*  5-https://www.techopedia.com/definition/1903/arcade-game
+*  6-https://en.wikipedia.org/wiki/Video_game
