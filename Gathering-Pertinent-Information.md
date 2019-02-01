@@ -126,20 +126,7 @@ https://www.amazon.in/video-games/b?ie=UTF8&node=976460031
 
 
 ## References:-
-Example 1-https://tabcorpgaming.com.au/ \
-Example 2-https://en.wikipedia.org/wiki/Video_game \
-Example 3-https://en.wikipedia.org/wiki/Arcade_game \
-Example 4-https://en.wikipedia.org/wiki/Virtual_reality \
-Example 5-https://en.wikipedia.org/wiki/Arduino \
-Example 6-https://en.wikipedia.org/wiki/Electric_battery \
-Example 7-https://en.wikipedia.org/wiki/Actuator \
-Example 8-https://en.wikipedia.org/wiki/DC_motor \
-Example 9-https://en.wikipedia.org/wiki/Manipulator_(device) \
-Example 10-https://en.wikipedia.org/wiki/Remote_sensing \
-Example 11-https://en.wikipedia.org/wiki/Sensor \
-Example 12-https://en.wikipedia.org/wiki/Nuts_and_Bolts \
-Example 13-https://en.wikipedia.org/wiki/Propeller \
-Example 14-https://en.wikipedia.org/wiki/Mower \
-Example 15-https://en.wikipedia.org/wiki/Ripper \
-Example 16-https://www.techopedia.com/definition/1903/arcade-game \
-Example 17-https://en.wikipedia.org/wiki/Video_game
+*  1-https://tabcorpgaming.com.au/ \
+*  2-https://en.wikipedia.org/wiki/Virtual_reality \
+*  3-https://www.techopedia.com/definition/1903/arcade-game \
+*  4-https://en.wikipedia.org/wiki/Video_game
