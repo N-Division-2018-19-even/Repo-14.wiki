@@ -47,50 +47,49 @@ Yes,we have gone through several DIY projects on gaming which we can modify it i
 ## Electronic components:-
 ### 1. Arduino:
 * Arduino is an open-source hardware and software company, project and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control both physically and digitally.
-* It consists of both a physical programmable circuit board (often referred to as a microcontroller) and a piece of software,that runs on your computer, used to write and upload computer code to the physical board. [5]
+* It consists of both a physical programmable circuit board (often referred to as a microcontroller) and a piece of software,that runs on your computer, used to write and upload computer code to the physical board. 
 ![rduino](https://user-images.githubusercontent.com/46956680/52080537-04706700-25be-11e9-8e86-38c06403dad5.jpg)
 ### 2. Battery:
-* An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars. When a battery is supplying electric power, its positive terminal is the cathode and its negative terminal is the anode. [6]
+* An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars. When a battery is supplying electric power, its positive terminal is the cathode and its negative terminal is the anode. 
 ![battery](https://user-images.githubusercontent.com/46956680/52080591-2bc73400-25be-11e9-97ec-31d555fb0a0e.jpg)
   
 ### 3. Actuators:
 * It is responsible for MOVING and CONTROLLING a mechanism.
-*It is operated by a source of energy ,typically ELECTRIC-CURRENT/ HYDRAULIC FLUID PRESSURE/PNEUMATIC PRESSURE and converts that energy into motion. [7]
-
+*It is operated by a source of energy ,typically ELECTRIC-CURRENT/ HYDRAULIC FLUID PRESSURE/PNEUMATIC PRESSURE and converts that energy into motion. 
 ![actuaters](https://user-images.githubusercontent.com/46956680/52080627-413c5e00-25be-11e9-8f21-b4736fbfeed1.jpg)
 
 ### 4. DC Motors:
 *It is any class of rotatory electrical device that converts Direct current (electrical energy) into Mechanical energy.
-*Its working principle is that, Whenever a current carrying conductor is placed in Magnetic field, it experiences a Mechanical force. [8]
+*Its working principle is that, Whenever a current carrying conductor is placed in Magnetic field, it experiences a Mechanical force. 
 ![dc](https://user-images.githubusercontent.com/46956680/52080695-6df07580-25be-11e9-923d-656f182eb728.jpg) 
 ### 5. Manipulator Linkage:
 * It is a type of actuator
 * It is a set of links connected by joints.
 * It performs several tasks such as PICKING AND PLACING OBJECTS.
-* It drives mechanism of MOVEMENT or ROTATION or SLINDING of links. [9]
+* It drives mechanism of MOVEMENT or ROTATION or SLINDING of links. 
 
 ### 6. Remote control:
 * It basically has two parts TRANSMITTER and RECEIVER.
 * TRANSMITTER combines the information signal to be carried with the radio frequency signal which generates the radio waves (carrier signal) . i.e. called MODULATION.
-* RECEIVER receives the carrier signal transmitted by the Transmitter and performs the action as instructed to it. [10]
+* RECEIVER receives the carrier signal transmitted by the Transmitter and performs the action as instructed to it.
 ### 7. Sensors:
-* Sensor is a device, module, or subsystem whose purpose is to detect events or changes in its environment and send the information to other electronics, frequently a computer processor. A sensor is always used with other electronics. [11]
+* Sensor is a device, module, or subsystem whose purpose is to detect events or changes in its environment and send the information to other electronics, frequently a computer processor. A sensor is always used with other electronics.
 ![sensors](https://user-images.githubusercontent.com/46956680/52080779-9a0bf680-25be-11e9-94c8-e4b88e568fe6.jpg)
 ## Mechanical components:-
 ### 8. Metal/fibre sheet:
 * It is used to make chassis of the machine in order to get a proper frame or dimension. 
 ### 9. Nuts and Bolts:
-* They act as LINKERS, hence used to join Links of the system. [12]
+* They act as LINKERS, hence used to join Links of the system. 
 ### 10. Propellers:
 * It is a device consisting of revolving shaft with two or more broad, angled, blades attached to it.
 * It transmits power to the system by converting ROTATIONAL MOTION into THRUST.
-* A Pressure difference is produced between the forward and the rare surfaces of air-foil shaped blade, and the fluid is accelerated behind the blade. [13]
+* A Pressure difference is produced between the forward and the rare surfaces of air-foil shaped blade, and the fluid is accelerated behind the blade. 
 ### 11. Mower Pan:
 * Mower is a device which cuts grass/weeds that grow on the ground.
-* Mower pan consists of mower, helps in cutting the weeds for cleaning purpose [14]
+* Mower pan consists of mower, helps in cutting the weeds for cleaning purpose.
 ### 12. Ripper:
 * It is a tool that is used to tear(/break ) or to collect something.
-* It can be also used to collect the wastes/debris from the lake and store in the container. [15]
+* It can be also used to collect the wastes/debris from the lake and store in the container. 
 
 ## 5. What direct solutions are available for the need statements given for you? 
 These are the following gaming platforms solutions through one can find entertainment:
@@ -102,13 +101,13 @@ One can find several games for entertainment purposes in a mall.It is one of the
 
 2.Arcade games:
 
-An arcade game is a game machine typically found in public places like malls, restaurants and amusement arcades, and is usually coin operated. Arcade games are usually video games, pinball machines or electromechanical games. The late 1970s through the 1980s was the golden age of the arcade games. [16]
+An arcade game is a game machine typically found in public places like malls, restaurants and amusement arcades, and is usually coin operated. Arcade games are usually video games, pinball machines or electromechanical games. The late 1970s through the 1980s was the golden age of the arcade games.
 
 ![](https://images-na.ssl-images-amazon.com/images/I/51QZi5dnAiL._SX425_.jpg)
 
 3.Video games:
 
-A video game is an electronic game that involves interaction with a user interface to generate visual feedback on a two- or three-dimensional video display device such as a TV screen, virtual reality headset or computer monitor. Since the 1980s, video games have become an increasingly important part of the entertainment industry, and whether they are also a form of art is a matter of dispute.The craze for video games among youngsters is never ending. [17]
+A video game is an electronic game that involves interaction with a user interface to generate visual feedback on a two- or three-dimensional video display device such as a TV screen, virtual reality headset or computer monitor. Since the 1980s, video games have become an increasingly important part of the entertainment industry, and whether they are also a form of art is a matter of dispute.The craze for video games among youngsters is never ending. 
 
 ![](https://www.gannett-cdn.com/media/2018/05/22/USATODAY/USATODAY/636625869344927495-iStock-133425591.jpg?quality=10)
 
