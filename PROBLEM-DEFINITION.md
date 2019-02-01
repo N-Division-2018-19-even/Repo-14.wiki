@@ -1,9 +1,9 @@
 # DESIGNERS
 1. Sharath
-1. prasad
-1. vrushab
-1. veerendra
-# client:-
+2. Prasad
+3. Vrushab
+4. Veerendra
+# Client:-
 Madhu Asundi
 
 
@@ -22,7 +22,7 @@ Madhu Asundi
 
 ## SOME OF THE OBSERVATIONS FROM THE LITERATURE SURVEY
 
-|sl.n|     OBSERVATION FROM SURVEY                                                                     | REQUIREMENTS  |
+|SL.No|     OBSERVATION FROM SURVEY                                                                     | REQUIREMENTS  |
 |----|-------------------------------------------------------------------------------------------------|---------------|
 |1   | Weight and the size of the machine based on the the fact that it should portable                | The machine weight should not exceed 5Kg. |
 | 2  | Considering that The machine should be available for all age groups                             | Must be made suitable for age group between 6 to 60 |
