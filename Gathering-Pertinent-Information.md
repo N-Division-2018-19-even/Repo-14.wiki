@@ -92,6 +92,16 @@ Yes,we have gone through several DIY projects on gaming which we can modify it i
 * It is a tool that is used to tear(/break ) or to collect something.
 * It can be also used to collect the wastes/debris from the lake and store in the container. [15]
 
+## 5. What direct solutions are available for the need statements given for you? 
+These are the following gaming platforms solutions through one can find entertainment:
+1. Games in malls:
+One can find several games for entertainment purposes in a mall.It is one of the major solutions and can play different types of games in a day and still not be bored and one can find people of different age groups in gaming zone of malls
+2.Arcade games:
+An arcade game is a game machine typically found in public places like malls, restaurants and amusement arcades, and is usually coin operated. Arcade games are usually video games, pinball machines or electromechanical games. The late 1970s through the 1980s was the golden age of the arcade games. [16]
+2.Video games:
+A video game is an electronic game that involves interaction with a user interface to generate visual feedback on a two- or three-dimensional video display device such as a TV screen, virtual reality headset or computer monitor. Since the 1980s, video games have become an increasingly important part of the entertainment industry, and whether they are also a form of art is a matter of dispute.The craze for video games among youngsters is never ending. [17]
+
+## 6.
 ## References:-
 Example 1-https://tabcorpgaming.com.au/ \
 Example 2-https://en.wikipedia.org/wiki/Video_game \
@@ -108,3 +118,5 @@ Example 12-https://en.wikipedia.org/wiki/Nuts_and_Bolts \
 Example 13-https://en.wikipedia.org/wiki/Propeller \
 Example 14-https://en.wikipedia.org/wiki/Mower \
 Example 15-https://en.wikipedia.org/wiki/Ripper \
+Example 16-https://www.techopedia.com/definition/1903/arcade-game \
+Example 17-https://en.wikipedia.org/wiki/Video_game
