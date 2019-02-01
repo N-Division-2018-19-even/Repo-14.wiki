@@ -27,6 +27,10 @@ Yes,we have gone through several DIY projects on gaming which we can modify it i
 
 ![gg](https://user-images.githubusercontent.com/46956680/52074391-c3715600-25af-11e9-8153-0750da997d91.jpg)
 
+3.Build an Arcade Machine-https://www.instructables.com/id/How-to-build-an-Arcade-Machine/
+
+
+
 ## 4.What all components & sub-components do you feel are needed for your project?
 
 
