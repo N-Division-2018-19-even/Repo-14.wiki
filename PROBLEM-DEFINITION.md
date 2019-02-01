@@ -1,13 +1,13 @@
 # DESIGNERS
-1. Sharath
-2. Prasad
-3. Vrushab
-4. Veerendra
+1. Sharath Kulkarni -1461
+2. Prasad Naik -1437
+3. Vrushabh A -1419
+4. Veerendra Patil -1407
 # Client:-
 Madhu Asundi
 
 
-|sl.n|     questions                                                           | category      |
+|SL.n|     questions                                                           | category      |
 |----|-------------------------------------------------------------------------|---------------|
 |1   | What is the maximum budget availed?                                     | CONSTRAINT  |
 | 2  | What is the size that you are excepting?                                | CONSTRAINT  |
@@ -43,8 +43,8 @@ Madhu Asundi
 |----------------|-------------|---------------|--------|--------------|-----|
 |User friendly	 |*****        | 1  	       |   1    |    0         |2    |
 Cost efficiency  |   0        |  ***|            0 |  1 |1
-|safety		 |0            |  0  |   ***      |   1 |1|
-|entertaining	 | 1  	       |  0     |	1     |    ***|2|
+|safety		 |1            |  0  |   ***      |   1 |2|
+|entertaining	 | 1  	       |  0     |	0     |    ***|1|
 
 ## Rank of objectives in decreasing order :-
 1.	User friendly.
