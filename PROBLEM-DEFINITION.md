@@ -27,32 +27,32 @@
 | 2  | Considering the fact of carrying efficiency and convinience                             | Machine weight should not exceed more than 2 kgs. |
 | 3  |Based on the price for the alternate products available in the markets,online marts and the feature's available|Cost of the machine should not exceed 4000 rupees. |
 | 4  | Based on  time and  use of the machine                                                          | The machine should be fast and it must have option of multiplayer.  |
-|
+
 
 	
 ## 1.1- OBJECTIVES:
-1.	The machine should be safe.
-2.	Machine must be affordable (less initial cost, low maintenance).
+1.	The machine should be safe and handy to use.
+2.	Machine must be affordable.
 3.	Machine must be entertaining.
-4.	Machine must be user friendly.
+4.	Machine must be user friendly and convinient.
 
 ## 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:
 
 |Goals	         |User friendly|Cost efficiency| safety	| entertaining |Total|
 |----------------|-------------|---------------|--------|--------------|-----|
-|User friendly	 |*****        | 1  	       |   1    |    0         |2    |
-Cost efficiency  |   0        |  ***|            1 |  0 |1
-|safety		 |0            |  0  |   ***      |   1 |1|
-|entertaining	 | 1  	       |  1     |	0     |    ***|2|
+|User friendly	 |***          | 1  	       |   1    |    0         |2    |
+|Cost efficiency |   1         |  ***          |    0   |  0           |1    |
+|Safety		 |0            |  1            |   ***  |    0         |1    |
+|Entertaining	 | 1  	       |  0            |1       |    ***       |2    |
 
 ## Rank of objectives in decreasing order :-
 1.	User friendly.
-2.	entertaiment
-3.	safety
-4.	Cost efficiency
+2.	Entertaining
+3.	Cost efficiency
+4.	Safe
 
-## PROBLEM DEFINITION(Based on objective)1.1:
-Design a user friendly  ,exciting ,gaming  machine which is entertaining ,affordable and safe to use.
+## PROBLEM DEFINITION (Based on objective)1.1:
+Design a user friendly, exciting gaming machine which is entertaining ,affordable and safe to use.
 
 ## IDENTIFY CONSTRAINTS
 1.	Maximum dimensions should be 30* 30* 30 cm*cm*cm
