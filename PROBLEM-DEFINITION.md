@@ -23,11 +23,11 @@
 
 |sl.n|     OBSERVATION FROM SURVEY                                                                     | REQUIREMENTS  |
 |----|-------------------------------------------------------------------------------------------------|---------------|
-|1   | Weight and the size of the machine based on the the fact that it should portable                | The machine weight should not exceed 2 to 3 Kg. |
-| 2  | Considering that The machine should be available for all age groups                             | Must be made suitable for age group between 6 to 20. |
-| 3  |Based on the price for the alternate products available in the market and the feature's available|Cost of the machine should not exceed 4000 rupees. |
-| 4  | Based on  time and  use of the machine                                                          | The machine should be fast and it must have option of multiplayer  |
-| 5  |Considering the interaction of the machine with the user                                         |  The machine should be completely automatic |
+| 1  | Make the machine that is easily operated by all.               | The machine should have less human interactions. |
+| 2  | Considering the fact of carrying efficiency and convinience                             | Machine weight should not exceed more than 2 kgs. |
+| 3  |Based on the price for the alternate products available in the markets,online marts and the feature's available|Cost of the machine should not exceed 4000 rupees. |
+| 4  | Based on  time and  use of the machine                                                          | The machine should be fast and it must have option of multiplayer.  |
+|
 
 	
 ## 1.1- OBJECTIVES:
