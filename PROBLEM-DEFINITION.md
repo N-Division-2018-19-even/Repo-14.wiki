@@ -71,8 +71,7 @@ Design a game machine which is user friendly, cost efficient , safe to use & ent
 4.      The machine should be able to sense the commands sent through aurdino and other electronic devices. 
 
 ## PROBLEM DEFINITION VERSION 1.3:
-1.	Design a gaming machine ,which is exciting ,user friendly ,new idea ,cost efficient  and entertaining . Cost of the machine should not exceed more than 4000.rs.&it should not weigh more 2-3kg . The machine should be able to sense the surroundings and identifying the command given to it.identifying the command given to it through bluetooth.It should be able notify the score,start,pause and other process.
-
+1.	Design a gaming machine ,which is exciting ,user friendly ,cost efficient and entertaining . Cost of the machine should not exceed more than Rs 4000.& it should not weigh more 2-3 kg . The machine should be able to sense the commands given to it through aurdino and other electronic devices. It should be able to run on the main external power supply. The machine should be movable and it should be able to sense lights and notify the gaming process by producing sounds or any other means.
 
 
 
