@@ -1,12 +1,12 @@
 # DESIGNERS
 1. Sharath
-1. Prasad
-1. Vrushab
-1. Veerendra
-# client:-Madhu Asundi
+2. Prasad
+3. Vrushab
+4. Veerendra
+# Client: Madhu Asundi
 
 
-|sl.n|     questions                                                           | category      |
+|Sl.n|     Questions                                                           | Category      |
 |----|-------------------------------------------------------------------------|---------------|
 | 1  | What is the maximum budget available?                                     | CONSTRAINT  |
 | 2  | What should be the size of the game machine?                                | CONSTRAINT  |
@@ -24,7 +24,7 @@
 |sl.n|     OBSERVATION FROM SURVEY                                                                     | REQUIREMENTS  |
 |----|-------------------------------------------------------------------------------------------------|---------------|
 | 1  | Make the machine that is easily operated by all.               | The machine should have less human interactions. |
-| 2  | Considering the fact of carrying efficiency and convinience                             | Machine weight should not exceed more than 2-3 kgs. |
+| 2  | Considering the fact of carrying efficiency and convenience                             | Machine weight should not exceed more than 2-3 kg. |
 | 3  |Based on the price for the alternate products available in the markets,online marts and the feature's available|Cost of the machine should not exceed 4000 rupees. |
 | 4  | Based on  time and  use of the machine                                                          | The machine should be fast and it must have option of multiplayer.  |
 
@@ -34,7 +34,7 @@
 1.	The machine should be safe and handy to use.
 2.	Machine must be affordable.
 3.	Machine must be entertaining.
-4.	Machine must be user friendly and convinient.
+4.	Machine must be user friendly and convenient.
 
 ## 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:
 
@@ -55,23 +55,23 @@
 Design a user friendly, exciting gaming machine which is entertaining ,affordable and safe to use.
 
 ## IDENTIFY CONSTRAINTS
-1.	Maximum dimensions should be 80* 80* 80 cm*cm*cm
-2.	Weight of the machine must not exceed more than 2-3 kg.
-3.	Cost of the machine should not exceed Rs.4000.
-4.      Must be made suitable to play for age of 8 years or above. 
+1. Maximum dimensions should be 80* 80* 80 cm*cm*cm
+2. Weight of the machine must not exceed more than 2-3 kg.
+3. Cost of the machine should not exceed Rs.4000.
+4. Must be made suitable to play for age of 8 years or above. 
 
 
 ## PROBLEM DEFINITION VERSION 1.2:
 Design a game machine which is user friendly, cost efficient , safe to use & entertaining. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more  2-3 kg. The machine must be made suitable to play for age of more than 8 years. 
 
 ## ESTABLISHING FUNCTIONS:
-1.	The machine should be able to work on its own with the external power supply provided.
-2.	It should be movable and should sense the lights.
-3.	It should be able notify the process by sounds or by any other means.
-4.      The machine should be able to sense the commands sent through aurdino and other electronic devices. 
+1. The machine should be able to work on its own with the external power supply provided.
+2. It should be movable and should sense the lights.
+3. It should be able notify the process by sounds or by any other means.
+4. The machine should be able to sense the commands sent through arduino and other electronic devices. 
 
 ## PROBLEM DEFINITION VERSION 1.3:
-1.	Design a gaming machine ,which is exciting ,user friendly ,cost efficient and entertaining . Cost of the machine should not exceed more than Rs 4000.& it should not weigh more 2-3 kg . The machine should be able to sense the commands given to it through aurdino and other electronic devices. It should be able to run on the main external power supply. The machine should be movable and it should be able to sense lights and notify the gaming process by producing sounds or any other means.
+1.	Design a gaming machine ,which is exciting ,user friendly ,cost efficient and entertaining . Cost of the machine should not exceed more than Rs 4000.& it should not weigh more 2-3 kg . The machine should be able to sense the commands given to it through arduino and other electronic devices. It should be able to run on the main external power supply. The machine should be movable and it should be able to sense lights and notify the gaming process by producing sounds or any other means.
 
 
 
