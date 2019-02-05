@@ -2,10 +2,10 @@
 ## Introduction:
 A game machine is an entertainment machine typically installed in public places such as restaurants, bars and amusement arcades. Most game machines are video games, pinball machines, electro-mechanical games, redemption games or merchandisers.
 
-## 1.What kind of information sources are to be searched?
+## 1.Information sources:
 We have gone through the internet for details of gaming club like 'Tabcorp Gaming Solutions' which supplies the latest gaming machines for malls,casinos and mega stores.We have also through various sites like wikipedia,Youtube channels for information regarding  various gaming platforms. [1]
 
-## 2.What are the existing solutions to the problem?
+## 2.Existing solutions to the problem:
 Many solutions are already present in the market and they too have different platforms,which many find interesting in their own ways.
 Following are some of the existing solutions:-
 ### 1.Video games
@@ -16,7 +16,7 @@ An arcade game or coin-op is a coin-operated entertainment machine typically ins
 This is the latest technology in the field of gaming platforms.
 Virtual reality (VR) is an interactive computer-generated experience taking place within a simulated environment. It incorporates mainly auditory and visual feedback, but may also allow other types of sensory feedback like haptic. This immersive environment can be similar to the real world or it can be fantastical. Augmented reality systems may also be considered a form of VR that layers virtual information over a live camera feed into a headset or through a smartphone or tablet device giving the user the ability to view three-dimensional images. [4]
  
-## 3.3  Have you gone through any DIY projects?
+## 3.DIY projects:
 Yes,we have gone through several DIY projects on gaming which we can modify it in our own way.
 
 1.Replica of flappy bird- https://www.youtube.com/watch?v=jPU4iv378ig
@@ -31,8 +31,7 @@ Yes,we have gone through several DIY projects on gaming which we can modify it i
 
 ![fz787npgnfsk1fu large](https://user-images.githubusercontent.com/46954034/52100122-22f55300-25fc-11e9-832e-b0723bce85a6.jpg)
 
-## 4.What all components & sub-components do you feel are needed for your project?
-
+## 4.Components & sub-components:
 
 | SL NO.  |  Electronic   |SL NO.  |   Mechanical  |
 | ------- | ------------- |------- | ------------- |
@@ -91,7 +90,7 @@ Yes,we have gone through several DIY projects on gaming which we can modify it i
 * It is a tool that is used to tear(/break ) or to collect something.
 * It can be also used to collect the wastes/debris from the lake and store in the container. 
 
-## 5. What direct solutions are available for the need statements given for you? 
+## 5.Direct solutions available: 
 These are the following gaming platforms solutions through one can find entertainment:
 1. Games in malls:
 
@@ -111,7 +110,7 @@ A video game is an electronic game that involves interaction with a user interfa
 
 ![](https://www.gannett-cdn.com/media/2018/05/22/USATODAY/USATODAY/636625869344927495-iStock-133425591.jpg?quality=10)
 
-## 6. What is the cost estimation for the existing solution?
+## 6.Cost estimation for the existing solution:
 
  The cost of existing solutions such as
 
@@ -125,7 +124,7 @@ https://www.amazon.in/video-games/b?ie=UTF8&node=976460031
 
 
 ## References:-
-*  1-https://tabcorpgaming.com.au/ \
-*  2-https://en.wikipedia.org/wiki/Virtual_reality \
-*  3-https://www.techopedia.com/definition/1903/arcade-game \
+*  1-https://tabcorpgaming.com.au/
+*  2-https://en.wikipedia.org/wiki/Virtual_reality
+*  3-https://www.techopedia.com/definition/1903/arcade-game
 *  4-https://en.wikipedia.org/wiki/Video_game
