@@ -6,17 +6,17 @@
 # Client: Madhu Asundi
 
 
-|Sl.n|     Questions                                                           | Category      |
-|----|-------------------------------------------------------------------------|---------------|
-| 1  | What is the maximum budget available?                                     | CONSTRAINT  |
-| 2  | What should be the size of the game machine?                                | CONSTRAINT  |
-| 3  | What is the maximum time that you want the game machine to be active?   | CONSTRAINT  |
-| 4  | What type of experience do you want when you interact with game machine?| OBJECTIVE  |
-| 5  | Should the machine be portable or not?                                  |  OBJECTIVE |
-| 6  | What kind of age group should it interact with?                         | OBJECTIVE |
-| 7  | Do you want a single player game or multiplayer?                        | FUNCTION |
-| 8  | How do you want the machine to interact?                                | FUNCTION |
-| 9  | Do you want any kind of notifications for start and end of game ?       | FUNCTION |
+|Sl.n|     Questions                                                           |       answers           | Category      |
+|----|-------------------------------------------------------------------------|-------------------------|---------------|
+| 1  | What is the maximum budget available?                                   | 4000 is the maximum budget available  | CONSTRAINT  |
+| 2  | What should be the size of the game machine?                            | 80* 80* 30 cm* cm* cm   | CONSTRAINT  |
+| 3  | What is the maximum time that you want the game machine to be active?   | 2 minutes| CONSTRAINT  |
+| 4  | What type of experience do you want when you interact with game machine?| exciting & interesting| OBJECTIVE  |
+| 5  | Should the machine be portable or not?                                  | yes it must be portable|  OBJECTIVE |
+| 6  | What kind of age group should it interact with?                         | 6-20 age| OBJECTIVE |
+| 7  | Do you want a single player game or multiplayer?                        | both single player and multiplayer| FUNCTION |
+| 8  | How do you want the machine to interact?                                | machine should quick and correct| FUNCTION |
+| 9  | Do you want any kind of notifications for start and end of game ?       | yes we want | FUNCTION |
 
 
 ## SOME OF THE OBSERVATIONS FROM THE LITERATURE SURVEY
@@ -55,7 +55,7 @@
 Design a user friendly, exciting gaming machine which is entertaining ,affordable and safe to use.
 
 ## IDENTIFY CONSTRAINTS
-1. Maximum dimensions should be 80* 80* 10 cm*cm*cm
+1. Maximum dimensions should be 80* 80* 30 cm*cm*cm
 2. Weight of the machine must not exceed more than 2-3 kg.
 3. Cost of the machine should not exceed Rs.4000.
 4. Must be made suitable to play for age of 8 years or above. 
