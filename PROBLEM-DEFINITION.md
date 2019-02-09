@@ -71,9 +71,10 @@ Design a game machine which is user friendly, cost efficient , safe to use & ent
 4. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds.
 5. The targets are continuously there in a movement.
 6. Laser gun should produce intense radiation when we trigger it.
+7. The game timing should be of 2 mins.
 
 ## PROBLEM DEFINITION VERSION 1.3:
-1.	Design a gaming machine ,which is exciting ,user friendly ,cost efficient and entertaining . Cost of the machine should not exceed more than Rs 4000.& it should not weigh more 2-3 kg . The machine targets should be able to sense the commands given by the user. The targets should be movable and it should be able to sense lights and notify the gaming process. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds and the radiations produced by the laser must be intense enough. 
+1.	Design a gaming machine ,which is exciting ,user friendly ,cost efficient and entertaining . Cost of the machine should not exceed more than Rs 4000.& it should not weigh more 2-3 kg . The machine targets should be able to sense the commands given by the user and the game time limits is 2 mins.. The targets should be movable and it should be able to sense lights and notify the gaming process. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds and the radiations produced by the laser must be intense enough. 
 
 
 
