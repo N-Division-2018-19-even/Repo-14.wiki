@@ -9,11 +9,11 @@
 |Sl.n|     Questions                                                           |       answers           | Category      |
 |----|-------------------------------------------------------------------------|-------------------------|---------------|
 | 1  | What is the maximum budget available?                                   | 4000 is the maximum budget available  | CONSTRAINT  |
-| 2  | What should be the size of the game machine?                            | 80* 80* 30 cm* cm* cm   | CONSTRAINT  |
+| 2  | What should be the size of the game machine?                            | 80* 80* 20 cm* cm* cm   | CONSTRAINT  |
 | 3  | What is the maximum time that you want the game machine to be active?   | 2 minutes| CONSTRAINT  |
 | 4  | What type of experience do you want when you interact with game machine?| exciting & interesting| OBJECTIVE  |
 | 5  | Should the machine be portable or not?                                  | yes it must be portable|  OBJECTIVE |
-| 6  | What kind of age group should it interact with?                         | 6-20 age| OBJECTIVE |
+| 6  | What kind of age group should it interact with?                         | 8 years or above| OBJECTIVE |
 | 7  | Do you want a single player game or multiplayer?                        | both single player and multiplayer| FUNCTION |
 | 8  | How do you want the machine to interact?                                | machine should quick and correct| FUNCTION |
 | 9  | Do you want any kind of notifications for start and end of game ?       | yes we want | FUNCTION |
@@ -55,7 +55,7 @@
 Design a user friendly, exciting gaming machine which is entertaining ,affordable and safe to use.
 
 ## IDENTIFY CONSTRAINTS
-1. Maximum dimensions should be 80* 80* 30 cm*cm*cm
+1. Maximum dimensions should be 80* 80* 20 cm*cm*cm
 2. Weight of the machine must not exceed more than 2-3 kg.
 3. Cost of the machine should not exceed Rs.4000.
 4. Must be made suitable to play for age of 8 years or above. 
@@ -66,14 +66,14 @@ Design a game machine which is user friendly, cost efficient , safe to use & ent
 
 ## ESTABLISHING FUNCTIONS:
 1. It should be movable and should sense the lights.
-2. It should be able notify the process by sounds or by any other means.
-3. The machine should be able to sense the commands sent through arduino and other electronic devices.
+2. It should be able notify the process.
+3. The machine should be able to sense the commands given by the user.
 4. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds.
 5. The targets are continuously there in a movement.
 6. Laser gun should produce intense radiation when we trigger it.
 
 ## PROBLEM DEFINITION VERSION 1.3:
-1.	Design a gaming machine ,which is exciting ,user friendly ,cost efficient and entertaining . Cost of the machine should not exceed more than Rs 4000.& it should not weigh more 2-3 kg . The machine should be able to sense the commands given to it through arduino and other electronic devices. It should be able to run on the main external power supply. The machine should be movable and it should be able to sense lights and notify the gaming process by producing sounds or any other means.
+1.	Design a gaming machine ,which is exciting ,user friendly ,cost efficient and entertaining . Cost of the machine should not exceed more than Rs 4000.& it should not weigh more 2-3 kg . The machine targets should be able to sense the commands given by the user. The targets should be movable and it should be able to sense lights and notify the gaming process. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds and the radiations produced by the laser must be intense enough. 
 
 
 
