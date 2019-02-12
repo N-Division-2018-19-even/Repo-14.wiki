@@ -17,6 +17,8 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 | MATERIAL  |   |   |
 | DATA  |   |   |
 
+BLACK BOX:
+
 ## User and system interaction:
 
 | USER  | SYSTEM FUNCTIONS |
@@ -26,7 +28,11 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 | End of game after two mins  | <ul><li>Tell the score </li><li>End the game by fall of all targets </li></ul>   |
 
 
+FUNCTIONAL TREE:
 
+GLASS BOX:
+
+MORPHOLOGICAL CHART:
 
 
 
