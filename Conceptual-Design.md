@@ -32,7 +32,7 @@ FUNCTIONAL TREE:
 
 GLASS BOX:
 
-MORPHOLOGICAL CHART:
+## MORPHOLOGICAL CHART:
 
 | FUNCTION     | MEAN 1        | MEAN 2             | MEAN 3          | 
 |--------------|---------------|--------------------|-----------------|
