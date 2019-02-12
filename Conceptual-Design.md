@@ -23,7 +23,7 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 | ------------- | ------------- |
 | Provide external supply  | <ul><li>Start of game with instructions</li><li>Motion of targets</li></ul>   |
 | Provide laser light   | <ul><li>Sense light</li><li>Fall of target</li></ul> <ul><li>Start of game with instructions</li>|
-
+| End of game after two mins  | <ul><li>Tell the score </li><li>End the game b fall of all targets </li></ul>   |
 
 
 
