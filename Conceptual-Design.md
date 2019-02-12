@@ -4,12 +4,29 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 
 ## List of main Functions:
 
-1.It should be movable and should sense the lights.\
-2.It should be able notify the process.\
-3.The machine should be able to sense the commands given by the user.\
-4.The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds.\
-5.The targets are continuously there in a movement.\
-6.Laser gun should produce intense radiation when we trigger it.
+1. It should be movable and should sense the lights.
+2. It should be able notify the process.
+3. The machine should be able to sense the commands given by the user.
+4. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds.
+5. The targets are continuously there in a movement.
+6. Laser gun should produce intense radiation when we trigger it.
+
+|  | INPUT | OUTPUT |
+| ------------- | ------------- | ------------- |
+| ENERGY  |   |   |
+| MATERIAL  |   |   |
+| DATA  |   |   |
+
+## User and system interaction:
+
+| USER  | SYSTEM FUNCTIONS |
+| ------------- | ------------- |
+| Provide external supply  | <ul><li>Start of game with instructions</li><li>Motion of targets</li></ul>   |
+| Provide laser light   | <ul><li>Sense light</li><li>Fall of target</li></ul> <ul><li>Start of game with instructions</li>|
+
+
+
+
 
 
 
