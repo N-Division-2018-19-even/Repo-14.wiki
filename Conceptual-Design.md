@@ -1,0 +1,17 @@
+# PROBLEM DEFINITION:
+
+Design a gaming machine ,which is exciting ,user friendly ,cost efficient and entertaining . Cost of the machine should not exceed more than Rs 4000.& it should not weigh more 2-3 kg . The machine targets should be able to sense the commands given by the user and the game time limits is 2 mins.. The targets should be movable and it should be able to sense lights and notify the gaming process. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds and the radiations produced by the laser must be intense enough.
+
+## List of main Functions:
+
+1.It should be movable and should sense the lights.\
+2.It should be able notify the process.\
+3.The machine should be able to sense the commands given by the user.\
+4.The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds.\
+5.The targets are continuously there in a movement.\
+6.Laser gun should produce intense radiation when we trigger it.
+
+
+
+
+
