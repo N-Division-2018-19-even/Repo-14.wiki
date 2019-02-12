@@ -34,6 +34,12 @@ GLASS BOX:
 
 MORPHOLOGICAL CHART:
 
+| FUNCTION     | MEAN 1        | MEAN 2             | MEAN 3          | 
+|--------------|---------------|--------------------|-----------------|
+| Movement     | Belt drives   | Chain drives       | Gear drives     |
+| Sensors      | Photo diodes  | Infrared radiation | LED             |
+| Notification | Beeping sound | Vibration          | Different tunes | 
+
 
 
 
