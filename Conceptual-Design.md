@@ -29,12 +29,12 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 ### SENSING
 | USER  | SYSTEM FUNCTIONS |
 | ------------- | ------------- |
-| Provide laser light   | <ul><li>Sense light</li><li>Fall of target</li></ul> <ul><li>Start of game with instructions</li>|
+| Provide laser light   | <ul><li>Sense light</li><li>Fall of target</li></ul> <ul><li>Stand of targets</li><li>Count the score</li></ul>|
 
 ### NOTIFICATION
 | USER  | SYSTEM FUNCTIONS |
 | ------------- | ------------- |
-| Hit as many as targets possible | <ul><li>Tell the score </li><li>End the game by fall of all targets </li></ul>   |
+| Hit as many as targets possible | <ul><li>Display the score digitally </li><li>End the game by fall of all targets </li></ul>   |
 
 
 ## FUNCTIONAL TREE:
