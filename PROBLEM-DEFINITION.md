@@ -34,11 +34,11 @@
 1.	The machine should be safe and handy to use.
 2.	Machine must be affordable.
 3.	Machine must be entertaining.
-4.	Machine must be user friendly and convenient.
+4.	Machine must be user friendly .
 
 ## 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:
 
-|Goals	         |User friendly|Cost efficiency| safety	| entertaining |Total|
+|Goals	         |User friendly|Affordable| safety	| entertaining |Total|
 |----------------|-------------|---------------|--------|--------------|-----|
 |User friendly	 |***          | 1  	       |   1    |    0         |2    |
 |Cost efficiency |   1         |  ***          |    0   |  0           |1    |
