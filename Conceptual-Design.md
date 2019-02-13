@@ -1,6 +1,6 @@
 # PROBLEM DEFINITION:
 
-Design a gaming machine ,which is exciting ,user friendly ,cost efficient and entertaining . Cost of the machine should not exceed more than Rs 4000.& it should not weigh more 2-3 kg . The machine targets should be able to sense the commands given by the user and the game time limits is 2 mins.. The targets should be movable and it should be able to sense lights and notify the gaming process. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds and the radiations produced by the laser must be intense enough.
+Design a gaming machine ,which is exciting ,user friendly ,cost efficient and entertaining . Cost of the machine should not exceed more than Rs. 4000 & it should not weigh more 2-3 kg.The machine targets should be able to sense the commands given by the user and the game time limits is 2 mins. The targets should be movable with variable speed and it should be able to sense lights and notify the gaming process. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds and the radiations produced by the laser must be intense enough.
 
 ## List of main Functions:
 
@@ -21,11 +21,20 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 
 ## User and system interaction:
 
+### MOVEMENT
 | USER  | SYSTEM FUNCTIONS |
 | ------------- | ------------- |
-| Provide external supply  | <ul><li>Start of game with instructions</li><li>Motion of targets in variable speed</li></ul>   |
+| <ul><li>Provide external supply</li><li>Aim the moving targets</li></ul> | <ul><li>Start of game with instructions</li><li>Motion of targets in variable speed</li></ul>   |
+
+### SENSING
+| USER  | SYSTEM FUNCTIONS |
+| ------------- | ------------- |
 | Provide laser light   | <ul><li>Sense light</li><li>Fall of target</li></ul> <ul><li>Start of game with instructions</li>|
-| End of game after two minutes  | <ul><li>Tell the score </li><li>End the game by fall of all targets </li></ul>   |
+
+### NOTIFICATION
+| USER  | SYSTEM FUNCTIONS |
+| ------------- | ------------- |
+| Hit as many as targets possible | <ul><li>Tell the score </li><li>End the game by fall of all targets </li></ul>   |
 
 
 ## FUNCTIONAL TREE:
