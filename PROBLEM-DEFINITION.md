@@ -41,7 +41,7 @@
 |Goals	         |User friendly|Rugged | safety	| entertaining |Total|
 |----------------|-------------|---------------|--------|--------------|-----|
 |User friendly	 |***          | 1  	       |   1    |    0         |2    |
-|Cost efficiency |   1         |  ***          |    0   |  0           |1    |
+|Rugged |   1         |  ***          |    0   |  0           |1    |
 |Safety		 |0            |  1            |   ***  |    0         |1    |
 |Entertaining	 | 1  	       |  0            |1       |    ***       |2    |
 
