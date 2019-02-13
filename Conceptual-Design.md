@@ -39,7 +39,7 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 
 | FUNCTION     | MEAN 1        | MEAN 2             | MEAN 3          | MEAN 4 |
 |--------------|---------------|--------------------|-----------------|--------|
-| Movement     | Belt drives   | Chain drives       | Gear drives     | Wheels |
+| Movement     | Belt drives   | Pendulum oscilating motion  | Gear drives     | Wheels |
 | Sensors      | Photo diodes  | proximity | light dependent | Photo voltaic cells |             
 | Notification | Beeping sound |     tunes | light blinkers | Vibrate |
 
