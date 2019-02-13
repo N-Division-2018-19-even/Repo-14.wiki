@@ -38,7 +38,7 @@
 
 ## 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:
 
-|Goals	         |User friendly|Affordable| safety	| entertaining |Total|
+|Goals	         |User friendly|Rugged | safety	| entertaining |Total|
 |----------------|-------------|---------------|--------|--------------|-----|
 |User friendly	 |***          | 1  	       |   1    |    0         |2    |
 |Cost efficiency |   1         |  ***          |    0   |  0           |1    |
@@ -48,7 +48,7 @@
 ## Rank of objectives in decreasing order :-
 1.	User friendly.
 2.	Entertaining
-3.	Affordable
+3.	Rugged
 4.	Safe
 
 ## PROBLEM DEFINITION (Based on objective)1.1:
