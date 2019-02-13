@@ -48,7 +48,7 @@
 ## Rank of objectives in decreasing order :-
 1.	User friendly.
 2.	Entertaining
-3.	Cost efficiency
+3.	Affordable
 4.	Safe
 
 ## PROBLEM DEFINITION (Based on objective)1.1:
