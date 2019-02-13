@@ -57,7 +57,7 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 | Movement     | Belt drives   | Chain drives       | Gear drives     | Wheels |
 | Sensors      | Photo diodes  | proximity | light dependent | Photo voltaic cells |             
 | Notification | Beeping sound |     tunes | light blinkers | Vibrate |
-| Display | Digitally |  Digitally   | Digitally | Digitally |
+| Display | Digitally |  7 segment   | Message | Audio |
 
 
 
