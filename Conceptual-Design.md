@@ -1,11 +1,11 @@
 # PROBLEM DEFINITION:
 
-Design a gaming machine ,which is exciting ,user friendly ,cost efficient and entertaining . Cost of the machine should not exceed more than Rs. 4000 & it should not weigh more 2-3 kg.The machine targets should be able to sense the commands given by the user and the game time limits is 2 mins. The targets should be movable with variable speed and it should be able to sense lights and notify the gaming process. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds and the radiations produced by the laser must be intense enough.
+Design a gaming machine ,which is exciting ,user friendly ,cost efficient and entertaining . Cost of the machine should not exceed more than Rs. 4000 & it should not weigh more 2-3 kg.The machine targets should be able to sense the commands given by the user and the game time limits is 2 mins. The targets should be movable with variable speed and it should be able to sense lights and notify the gaming process and display the score. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds and the radiations produced by the laser must be intense enough.
 
 ## List of main Functions:
 
 1. It should be movable with variable speed and should sense the lights.
-2. It should be able to notify the process.
+2. It should be able to notify the process and display the score.
 3. The machine should be able to sense the commands given by the user.
 4. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds.
 5. The targets are continuously there in a movement.
@@ -16,6 +16,7 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 | MOVEMENT |  ELECTRICAL ENERGY | HEAT ENERGY  |
 |SENSING |  DATA |   NOTIFICATION RESPONSE|
 |  NOTIFICATION | GAMING PROCESS  | ENTERTAINMENT  |
+|  DISPLAY | DATA  | DISPLAY SCORE  |
 
 ## BLACK BOX:  ![expo4](https://user-images.githubusercontent.com/46953452/52690297-2fc26100-2f83-11e9-8e83-364abd5da386.PNG)
 
@@ -34,7 +35,12 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 ### NOTIFICATION
 | USER  | SYSTEM FUNCTIONS |
 | ------------- | ------------- |
-| Hit as many as targets possible | <ul><li>Display the score digitally </li><li>End the game by fall of all targets </li></ul>   |
+| Hit as many as targets possible | <ul><li>End the game by fall of all targets </li></ul>   |
+
+### DISPLAY
+| USER  | SYSTEM FUNCTIONS |
+| ------------- | ------------- |
+| Hit as many as targets possible | <ul><li>Display the score digitally</li></ul>   |
 
 
 ## FUNCTIONAL TREE:
@@ -51,6 +57,7 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 | Movement     | Belt drives   | Chain drives       | Gear drives     | Wheels |
 | Sensors      | Photo diodes  | proximity | light dependent | Photo voltaic cells |             
 | Notification | Beeping sound |     tunes | light blinkers | Vibrate |
+| Display | Digitally |  Digitally   | Digitally | Digitally |
 
 
 
