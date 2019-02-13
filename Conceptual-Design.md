@@ -40,8 +40,8 @@ GLASS BOX: ![expo3](https://user-images.githubusercontent.com/46953452/52689131-
 | FUNCTION     | MEAN 1        | MEAN 2             | MEAN 3          | 
 |--------------|---------------|--------------------|-----------------|
 | Movement     | Belt drives   | Chain drives       | Gear drives     |
-| Sensors      | Photo diodes  | Infrared radiation | LED             |
-| Notification | Beeping sound | Vibration          | Different tunes | 
+| Sensors      | Photo diodes  | proximity | light dependent|             |
+| Notification | Beeping sound |     tunes | light blinkers |
 
 
 
