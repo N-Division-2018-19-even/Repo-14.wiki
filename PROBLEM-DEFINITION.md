@@ -66,7 +66,7 @@ Design a game machine which is user friendly, cost efficient , safe to use & ent
 
 ## ESTABLISHING FUNCTIONS:
 1. It should be movable with variable speed and should sense the lights.
-2. It should be able notify the process.
+2. It should be able notify the process and display the score.
 3. The machine should be able to sense the commands given by the user.
 4. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds.
 5. The targets are continuously there in a movement.
