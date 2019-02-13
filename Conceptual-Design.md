@@ -11,11 +11,11 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 5. The targets are continuously there in a movement.
 6. Laser gun should produce intense radiation when we trigger it.
 
-|  | INPUT | OUTPUT |
-| ------------- | ------------- | ------------- |
-| ENERGY  |   |   |
-| MATERIAL  |   |   |
-| DATA  |   |   |
+| functions | INPUT         | OUTPUT        |
+|-----------|---------------|---------------|
+| MOVEMENT |  ELECTRICAL ENERGY | HEAT ENERGY  |
+|SENSING |  DATA |   ENTERTAINMENT|
+|  NOTIFICATION | GAMING PROCESS  | ------  |
 
 BLACK BOX:
 
