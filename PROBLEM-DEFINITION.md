@@ -1,14 +1,14 @@
 # DESIGNERS
-1. Sharath
-2. Prasad
-3. Vrushab
-4. Veerendra
+1. Sharath Kulkarni 
+2. Prasad Naik
+3. Vrushab A
+4. Veerendra Patil
 # Client: Madhu Asundi
 
 
-|Sl.n|     Questions                                                           |       answers           | Category      |
+|Sl.NO|     Questions                                                           |       Answers           | Category      |
 |----|-------------------------------------------------------------------------|-------------------------|---------------|
-| 1  | What is the maximum budget available?                                   | 4000 is the maximum budget available  | CONSTRAINT  |
+| 1  | What is the maximum budget available?                                   | Rs. 4000 is the maximum budget available  | CONSTRAINT  |
 | 2  | What should be the size of the game machine?                            | 80* 80* 20 cm* cm* cm   | CONSTRAINT  |
 | 3  | What is the maximum time that you want the game machine to be active?   | 2 minutes| CONSTRAINT  |
 | 4  | What type of experience do you want when you interact with game machine?| exciting & interesting| OBJECTIVE  |
@@ -21,7 +21,7 @@
 
 ## SOME OF THE OBSERVATIONS FROM THE LITERATURE SURVEY
 
-|sl.n|     OBSERVATION FROM SURVEY                                                                     | REQUIREMENTS  |
+|SL.NO|     OBSERVATION FROM SURVEY                                                                     | REQUIREMENTS  |
 |----|-------------------------------------------------------------------------------------------------|---------------|
 | 1  | Make the machine that is easily operated by all.               | The machine should have less human interactions. |
 | 2  | Considering the fact of carrying efficiency and convenience                             | Machine weight should not exceed more than 2-3 kg. |
@@ -65,7 +65,7 @@ Design a user friendly, exciting gaming machine which is entertaining ,affordabl
 Design a game machine which is user friendly, cost efficient , safe to use & entertaining. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more  2-3 kg. The machine must be made suitable to play for age of more than 8 years. 
 
 ## ESTABLISHING FUNCTIONS:
-1. It should be movable and should sense the lights.
+1. It should be movable with variable speed and should sense the lights.
 2. It should be able notify the process.
 3. The machine should be able to sense the commands given by the user.
 4. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds.
@@ -73,8 +73,9 @@ Design a game machine which is user friendly, cost efficient , safe to use & ent
 6. Laser gun should produce intense radiation when we trigger it.
 
 
+
 ## PROBLEM DEFINITION VERSION 1.3:
-1.	Design a gaming machine ,which is exciting ,user friendly ,cost efficient and entertaining . Cost of the machine should not exceed more than Rs 4000.& it should not weigh more 2-3 kg . The machine targets should be able to sense the commands given by the user and the game time limits is 2 mins.. The targets should be movable and it should be able to sense lights and notify the gaming process. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds and the radiations produced by the laser must be intense enough. 
+1.	Design a gaming machine ,which is exciting ,user friendly ,cost efficient and entertaining . Cost of the machine should not exceed more than Rs. 4000 & it should not weigh more 2-3 kg.The machine targets should be able to sense the commands given by the user and the game time limits is 2 mins. The targets should be movable with variable speed and it should be able to sense lights and notify the gaming process. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds and the radiations produced by the laser must be intense enough. 
 
 
 
