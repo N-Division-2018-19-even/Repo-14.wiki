@@ -32,7 +32,7 @@ FUNCTIONAL TREE:
 
 ![](https://user-images.githubusercontent.com/46954034/52688195-66947900-2f7b-11e9-900e-1eb3c04a3325.JPG)
 
-GLASS BOX: ![expo3](https://user-images.githubusercontent.com/46953452/52689131-20d9af80-2f7f-11e9-966f-f979a7a9bd4a.PNG)
+GLASS BOX: 
 
 
 ## MORPHOLOGICAL CHART:
