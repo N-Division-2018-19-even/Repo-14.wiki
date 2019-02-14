@@ -59,6 +59,27 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 | Notification | Beeping sound |     tunes | light blinkers | Vibrate |
 | Display | Digitally |  7 segment   | Message | Audio |
 
+## Weightage for the objectives
+
+|   Objectives  | Weightage |
+|:-------------:|:---------:|
+| User-friendly |           |
+|     Safety    |           |
+|     Budget    |           |
+|     Rugged    |           |
+
+
+## Pugh Chart
+
+|   Objectives  | Design 1 | Design 2 | Design 3 | Design 4 |
+|:-------------:|:--------:|----------|----------|----------|
+| User-friendly |          |          |          |          |
+|     Safety    |          |          |          |          |
+|     Budget    |          |          |          |          |
+|     Rugged    |          |          |          |          |
+| Score +       |          |          |          |          |
+| Score -       |          |          |          |          |
+| Total         |          |          |          |          |
 
 
 
