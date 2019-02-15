@@ -59,6 +59,11 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 | Notification | Beeping sound |     tunes | light blinkers | Vibrate |
 | Display | Digitally |  7 segment   | Message | Audio |
 
+## DESIGN 1:
+## DESIGN 2:
+## DESIGN 3:
+## DESIGN 4:
+
 ## Weightage for the objectives
 
 |   Objectives  | Weightage |
