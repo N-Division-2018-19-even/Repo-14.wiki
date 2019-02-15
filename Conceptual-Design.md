@@ -59,7 +59,8 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 | Notification | Beeping sound |     tunes | light blinkers | Vibrate |
 | Display | Digitally |  7 segment   | Message | Audio |
 
-## DESIGN 1:
+## DESIGN 1: ![wxpo7 2](https://user-images.githubusercontent.com/46953452/52828504-1ccc9f80-30ef-11e9-9c7f-4558f1831a7b.jpeg)
+
 ## DESIGN 2:
 ## DESIGN 3:
 ## DESIGN 4:
