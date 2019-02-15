@@ -32,27 +32,27 @@
 	
 ## 1.1- OBJECTIVES:
 1.	The machine should be safe and handy to use.
-2.	Machine must be affordable.
-3.	Machine must be entertaining.
-4.	Machine must be user friendly .
+2.	Machine must be entertaining.
+3.	Machine must be user friendly.
+4.	Machine must be  Rugged.
 
 ## 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:
 
-|Goals	         |User friendly|Rugged | safety	| entertaining |Total|
+|Goals	         | safety	|Entertaining |User friendly| Rugged |Total|
 |----------------|-------------|---------------|--------|--------------|-----|
-|User friendly	 |***          | 1  	       |   1    |    0         |2    |
-|Rugged |   1         |  ***          |    0   |  0           |1    |
-|Safety		 |0            |  1            |   ***  |    0         |1    |
-|Entertaining	 | 1  	       |  0            |1       |    ***       |2    |
+|Safety |***          | 1  	       |   1    |    0         |2    |
+|Entertaining |   1         |  ***          |    0   |  0           |1    |
+|User friendly	 |0            |  1            |   ***  |    0         |1    |
+|Rugged| 1  	       |  0            |1       |    ***       |2    |
 
 ## Rank of objectives in decreasing order :-
-1.	User friendly.
+1.	Safety
 2.	Entertaining
-3.	Rugged
-4.	Safe
+3.	User friendly.
+4.	Rugged
 
 ## PROBLEM DEFINITION (Based on objective)1.1:
-Design a user friendly, exciting gaming machine which is entertaining ,affordable and safe to use.
+Design a exciting gaming machine which is safe, entertaining, user friendly and rugged.
 
 ## IDENTIFY CONSTRAINTS
 1. Maximum dimensions should be 80* 80* 20 cm*cm*cm
@@ -62,7 +62,7 @@ Design a user friendly, exciting gaming machine which is entertaining ,affordabl
 
 
 ## PROBLEM DEFINITION VERSION 1.2:
-Design a game machine which is user friendly, cost efficient , safe to use & entertaining. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more  2-3 kg. The machine must be made suitable to play for age of more than 8 years. 
+Design a exciting gaming machine which is safe, entertaining, user friendly and rugged. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more  2-3 kg. The machine must be made suitable to play for age of more than 8 years. 
 
 ## ESTABLISHING FUNCTIONS:
 1. It should be movable with variable speed and should sense the lights.
@@ -75,7 +75,7 @@ Design a game machine which is user friendly, cost efficient , safe to use & ent
 
 
 ## PROBLEM DEFINITION VERSION 1.3:
-1.	Design a gaming machine ,which is exciting ,user friendly ,cost efficient and entertaining . Cost of the machine should not exceed more than Rs. 4000 & it should not weigh more 2-3 kg.The machine targets should be able to sense the commands given by the user and the game time limits is 2 mins. The targets should be movable with variable speed and it should be able to sense lights and notify the gaming process. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds and the radiations produced by the laser must be intense enough. 
+1.	Design a exciting gaming machine which is safe, entertaining, user friendly and rugged. Cost of the machine should not exceed more than Rs. 4000 & it should not weigh more 2-3 kg.The machine targets should be able to sense the commands given by the user and the game time limits is 2 mins. The targets should be movable with variable speed and it should be able to sense lights and notify the gaming process. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds and the radiations produced by the laser must be intense enough. 
 
 
 
