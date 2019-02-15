@@ -18,7 +18,8 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 |  NOTIFICATION | GAMING PROCESS  | ENTERTAINMENT  |
 |  DISPLAY | DATA  | DISPLAY SCORE  |
 
-## BLACK BOX:  
+## BLACK BOX:  ![expo7 1](https://user-images.githubusercontent.com/46953452/52828232-f35f4400-30ed-11e9-855b-ced134bb5827.PNG)
+
 
 ## User and system interaction:
 
