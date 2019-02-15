@@ -1,25 +1,25 @@
 ## Prioritized objectives
-   1. User friendly.
+   1. Safety.
    2. Entertaining
-   3. Rugged
-   4. Safe
+   3. User-friendly
+   4. Rugged
 
 ## Weightage for the objectives
 
 |   Objectives  | Weightage |
 |:-------------:|:---------:|
-| User-friendly |           |
-|     Safety    |           |
-|    Budget  |           |
+| Safety |     9      |
+|    Entertaining     |           |
+|  User-friendly |           |
 |     Rugged    |           |
 
 ## Pugh Chart
 
 |   Objectives  | Design 1 | Design 2 | Design 3 | Design 4 |
 |:-------------:|:--------:|----------|----------|----------|
-| User-friendly |          |    Datum      |          |          |
-|     Safety    |          |          |          |          |
-|     Budget    |          |          |          |          |
+|  Safety  |          |    Datum      |          |          |
+|     Entertaining   |          |          |          |          |
+|     User-friendly    |          |          |          |          |
 |     Rugged    |          |          |          |          |
 | Score +       |          |          |          |          |
 | Score -       |          |          |          |          |
