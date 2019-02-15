@@ -68,27 +68,3 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 ## DESIGN 4: ![expo7 4](https://user-images.githubusercontent.com/46953452/52828600-6b7a3980-30ef-11e9-9c5a-6a992bd31830.jpeg)
 
 
-## Weightage for the objectives
-
-|   Objectives  | Weightage |
-|:-------------:|:---------:|
-| User-friendly |           |
-|     Safety    |           |
-|    Budget  |           |
-|     Rugged    |           |
-
-## Pugh Chart
-
-|   Objectives  | Design 1 | Design 2 | Design 3 | Design 4 |
-|:-------------:|:--------:|----------|----------|----------|
-| User-friendly |          |          |          |          |
-|     Safety    |          |          |          |          |
-|     Budget    |          |          |          |          |
-|     Rugged    |          |          |          |          |
-| Score +       |          |          |          |          |
-| Score -       |          |          |          |          |
-| Total         |          |          |          |          |
-
-
-
-
