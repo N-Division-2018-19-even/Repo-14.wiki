@@ -1,3 +1,9 @@
+## Prioritized objectives
+   1. User friendly.
+   2. Entertaining
+   3. Rugged
+   4. Safe
+
 ## Weightage for the objectives
 
 |   Objectives  | Weightage |
@@ -19,6 +25,4 @@
 | Score -       |          |          |          |          |
 | Total         |          |          |          |          |
 
-
-
-
+## Justification
