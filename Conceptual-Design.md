@@ -72,11 +72,11 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 
 |   Objectives  | Weightage |
 |:-------------:|:---------:|
-| User-friendly |           |
-|     Safety    |           |
-|     Budget    |           |
-|     Rugged    |           |
-
+| safety |           |
+|     entertainment   |           |
+|     ease of use  |           |
+|     portability   |           |
+|    cost           |           |
 
 ## Pugh Chart
 
