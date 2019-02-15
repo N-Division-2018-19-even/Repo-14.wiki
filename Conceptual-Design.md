@@ -65,7 +65,8 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 
 ## DESIGN 3: ![expo7 6](https://user-images.githubusercontent.com/46953452/52828575-52718880-30ef-11e9-8b63-43f2fa720936.jpeg)
 
-## DESIGN 4:
+## DESIGN 4: ![expo7 4](https://user-images.githubusercontent.com/46953452/52828600-6b7a3980-30ef-11e9-9c5a-6a992bd31830.jpeg)
+
 
 ## Weightage for the objectives
 
