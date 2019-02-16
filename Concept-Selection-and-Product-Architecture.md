@@ -26,3 +26,18 @@
 | Total         |     21     |          |     1     |      3    |
 
 ## Justification
+Design 1
+
+| objective | score given  |Justification|
+|:---------:|:------------:|-------------|
+|Interaction| 5    |The movement of the target is sideways to and forth which makes quite exciting to play|
+|Entertaining|16   |Its quite entertaining to aim at 2 moving targets|
+|Cost|-6   |It may cost more because of the way of interaction|
+|Rugged|4   |It is strong and sustainable |
+
+
+
+
+
+
+
