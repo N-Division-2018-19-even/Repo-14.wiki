@@ -43,7 +43,7 @@
 |Interaction|   -5         |Targets are visible in only 1 directions makes the interaction very less with the system|           
 |Entertaining|       8      |Its entertaining but less compared to the refrence design             |
 |Cost         |    -6        |Its costly than the refrence design as it involves alot of mechanisms             |
-|Rugged      |      4       |             |          
+|Rugged      |      4       |its strong enough      |          
 
 
 ###  Design 4
