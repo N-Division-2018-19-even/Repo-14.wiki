@@ -81,7 +81,7 @@
 
 |         |   SUB-SYSTEM 1 | SUB-SYSTEM 3 | SUB-SYSTEM 4 |
 |---------|----------------|--------------|--------------|
-|Material Interaction|   | | |
+|Material Interaction|   ❎ |  ❎| ❎ |
 |Energy interaction| | | |
 |Data Interaction| | | |
 |Spatial Interaction| | | |
@@ -91,7 +91,7 @@
 
 |         |   SUB-SYSTEM 1 | SUB-SYSTEM 2 | SUB-SYSTEM 4 |
 |---------|----------------|--------------|--------------|
-|Material Interaction|   | | |
+|Material Interaction| ❎   | ❎ |  ❎|
 |Energy interaction| | | |
 |Data Interaction| | | |
 |Spatial Interaction| | | |
@@ -100,7 +100,7 @@
 
 |         |   SUB-SYSTEM 1 | SUB-SYSTEM 2 | SUB-SYSTEM 3 |
 |---------|----------------|--------------|--------------|
-|Material Interaction|   | | |
+|Material Interaction| ❎   |  ❎| ❎ |
 |Energy interaction| | | |
 |Data Interaction| | | |
 |Spatial Interaction| | | |
