@@ -26,7 +26,7 @@
 | Total         |     21     |          |     1     |      3    |
 
 #  Justification
-## Design 1
+### Design 1
 
 | objective | score given  |Justification|
 |:---------:|:------------:|-------------|
@@ -35,7 +35,16 @@
 |Cost|-6   |It may cost more because of the way of interaction|
 |Rugged|4   |It is strong and sustainable |
 
-## Design 2
+###  Design 2
+
+| objective | score given  |Justification|
+|:---------:|:------------:|-------------|
+|Interaction|    ||
+|Entertaining|   ||
+|Cost|   ||
+|Rugged|   | |
+
+### Design 3
 
 | objective | score given  |Justification|
 |:---------:|:------------:|-------------|
@@ -53,7 +62,7 @@
 |Cost|   ||
 |Rugged|   | |
 
-## Design 3
+###  Design 4
 
 | objective | score given  |Justification|
 |:---------:|:------------:|-------------|
@@ -61,6 +70,8 @@
 |Entertaining|   ||
 |Cost|   ||
 |Rugged|   | |
+
+
 
 
 
