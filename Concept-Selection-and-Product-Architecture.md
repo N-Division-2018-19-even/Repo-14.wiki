@@ -76,8 +76,8 @@
 |Data Interaction| ✅ | ✅|✅ |
 |Spatial Interaction| ✅ | ❎| ❎|
 
-
- 
+ ### EXPLANATION: There is no energy transformation between the other sub-systems with the first sub-system.
+There is electrical energy transformation and data interaction with 2,3 and 4 sub-systems. There is a spatial interaction with sub-system, But not with other systems.
 
 ### SUB-SYSTEM 2:
 
