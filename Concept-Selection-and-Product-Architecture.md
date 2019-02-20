@@ -75,6 +75,8 @@
 |Energy interaction| ✅ | ✅| ✅|
 |Data Interaction| ✅ | ✅|✅ |
 |Spatial Interaction| ✅ | ❎| ❎|
+
+
  
 
 ### SUB-SYSTEM 2:
