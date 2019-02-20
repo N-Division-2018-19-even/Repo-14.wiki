@@ -101,9 +101,9 @@
 |         |   SUB-SYSTEM 1 | SUB-SYSTEM 2 | SUB-SYSTEM 3 |
 |---------|----------------|--------------|--------------|
 |Material Interaction| ❎   |  ❎| ❎ |
-|Energy interaction|✅ | | |
-|Data Interaction|✅ | | |
-|Spatial Interaction|❎ | | |
+|Energy interaction|✅ |❎ |✅ |
+|Data Interaction|✅ |❎ | ✅|
+|Spatial Interaction|❎ |❎ |✅ |
 
 
 
