@@ -122,6 +122,9 @@ There is electrical energy transformation and data interaction with 1,2 and 4 su
 There is no energy transformation between the other sub-systems with the fourth sub-system.
 There is electrical energy transformation and data interaction with 1 and 3 and not with sub-system 4. There is a spatial interaction with sub-system 3, But not with other systems.
 
+![sahc a](https://user-images.githubusercontent.com/46953452/53083241-818b5e00-3524-11e9-93e1-5f894cd088b2.PNG)
+
+
 
 
 
