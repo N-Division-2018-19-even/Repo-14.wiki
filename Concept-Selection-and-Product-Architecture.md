@@ -76,7 +76,7 @@
 
  ### EXPLANATION: 
 There is no material transformation between sub-systems.
-There is electrical energy transformation and data interaction between sub-systems. There is a spatial interaction between sub-systems.
+There is electrical energy transformation and data interaction(when the target is hit then there must be sense of light by the photo diode as commanded through the Arduino.) between sub-systems. There is a spatial interaction between sub-systems.
 
 ### SUB-SYSTEM 2:
 
@@ -89,7 +89,7 @@ There is electrical energy transformation and data interaction between sub-syste
 
 ### EXPLANATION: 
 There is no material transformation between the  sub-system.
-There is electrical energy transformation and data interaction with  with  sub-systems . There is a spatial interaction with sub-system 1 and 2.
+There is electrical energy transformation and data interaction(fallen targets must stand up within 5-7 seconds by the servo motors as commanded through Arduino.) between sub-systems . There is a spatial interaction with sub-system 1 and 2.
 
 
 
