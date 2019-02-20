@@ -91,6 +91,9 @@ There is electrical energy transformation and data interaction(when the target i
 There is no material transformation between the  sub-system.
 There is electrical energy transformation and data interaction(fallen targets must stand up within 5-7 seconds by the servo motors as commanded through Arduino.) between sub-systems . There is a spatial interaction with sub-system 1 and 2.
 
+### Component Hierarchy:
+![dsefsbdfabh](https://user-images.githubusercontent.com/46953452/53087516-653fef00-352d-11e9-9a7b-81af3923a6f0.PNG)
+
 
 
 
