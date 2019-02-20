@@ -77,7 +77,7 @@
 |Spatial Interaction| | | |
 
 
-### SUB-SYSTEM 2
+### SUB-SYSTEM 2:
 
 |         |   SUB-SYSTEM 1 | SUB-SYSTEM 3 | SUB-SYSTEM 4 |
 |---------|----------------|--------------|--------------|
@@ -87,7 +87,7 @@
 |Spatial Interaction| | | |
 
 
-###  SUB-SYSTEM 3
+###  SUB-SYSTEM 3:
 
 |         |   SUB-SYSTEM 1 | SUB-SYSTEM 2 | SUB-SYSTEM 4 |
 |---------|----------------|--------------|--------------|
@@ -96,7 +96,7 @@
 |Data Interaction| | | |
 |Spatial Interaction| | | |
 
-###  SUB-SYSTEM 4
+###  SUB-SYSTEM 4:
 
 |         |   SUB-SYSTEM 1 | SUB-SYSTEM 2 | SUB-SYSTEM 3 |
 |---------|----------------|--------------|--------------|
