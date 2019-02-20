@@ -56,17 +56,17 @@
 |Rugged| -4  | it is not sustainable|
 
 # List of sub-systems
-### movement
-### sensing
-### notifying
-### displaying
+### 1.movement
+### 2.sensing
+### 3.notifying
+### 4.displaying
 
 
 # System Interaction Details Table
-### Material Interaction:
-### Energy interaction:
-### Data Interaction:
-### Spatial Interaction:
+### 1.Material Interaction:
+### 2.Energy interaction:
+### 3.Data Interaction:
+### 4.Spatial Interaction:
 
 ###  SUB-SYSTEM 1:
 |         |   SUB-SYSTEM 2 | SUB-SYSTEM 3 | SUB-SYSTEM 4 |
