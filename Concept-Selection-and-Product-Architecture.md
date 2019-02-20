@@ -92,8 +92,7 @@ There is no material transformation between the  sub-system.
 There is electrical energy transformation and data interaction with  with  sub-systems . There is a spatial interaction with sub-system 1 and 2.
 
 
-## COMPONENTS HIERARCHY:
-![sahc a](https://user-images.githubusercontent.com/46953452/53083241-818b5e00-3524-11e9-93e1-5f894cd088b2.PNG)
+
 
 
 
