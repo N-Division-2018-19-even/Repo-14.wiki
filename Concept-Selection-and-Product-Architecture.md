@@ -25,8 +25,8 @@
 | Score -       |    -6      |          |     11     |     10     |
 | Total         |     21     |          |     1     |      3    |
 
-## Justification
-Design 1
+#  Justification
+## Design 1
 
 | objective | score given  |Justification|
 |:---------:|:------------:|-------------|
@@ -34,6 +34,38 @@ Design 1
 |Entertaining|16   |Its quite entertaining to aim at 2 moving targets|
 |Cost|-6   |It may cost more because of the way of interaction|
 |Rugged|4   |It is strong and sustainable |
+
+## Design 2
+
+| objective | score given  |Justification|
+|:---------:|:------------:|-------------|
+|Interaction|    ||
+|Entertaining|   ||
+|Cost|   ||
+|Rugged|   | |
+
+## Design 3
+
+| objective | score given  |Justification|
+|:---------:|:------------:|-------------|
+|Interaction|    ||
+|Entertaining|   ||
+|Cost|   ||
+|Rugged|   | |
+
+## Design 3
+
+| objective | score given  |Justification|
+|:---------:|:------------:|-------------|
+|Interaction|    ||
+|Entertaining|   ||
+|Cost|   ||
+|Rugged|   | |
+
+
+
+
+
 
 
 
