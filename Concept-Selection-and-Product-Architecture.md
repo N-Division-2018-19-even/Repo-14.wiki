@@ -77,7 +77,7 @@
 |Spatial Interaction| ✅ | ❎| ❎|
 
  ### EXPLANATION: There is no energy transformation between the other sub-systems with the first sub-system.
-There is electrical energy transformation and data interaction with 2,3 and 4 sub-systems. There is a spatial interaction with sub-system, But not with other systems.
+There is electrical energy transformation and data interaction with 2,3 and 4 sub-systems. There is a spatial interaction with sub-system 2, But not with other systems.
 
 ### SUB-SYSTEM 2:
 
@@ -87,6 +87,10 @@ There is electrical energy transformation and data interaction with 2,3 and 4 su
 |Energy interaction| ✅|✅ | ❎|
 |Data Interaction|✅ | ✅| ❎|
 |Spatial Interaction|✅ |✅ |❎ |
+
+### EXPLANATION: There is no energy transformation between the other sub-systems with the second sub-system.
+There is electrical energy transformation and data interaction with 1,3 and not with  sub-systems 4. There is a spatial interaction with sub-system 1 and 3, But not with 4.
+
 
 
 ###  SUB-SYSTEM 3:
@@ -98,6 +102,10 @@ There is electrical energy transformation and data interaction with 2,3 and 4 su
 |Data Interaction|✅ |✅ |✅ |
 |Spatial Interaction|❎ |✅ | ✅|
 
+### EXPLANATION: There is no energy transformation between the other sub-systems with the third sub-system.
+There is electrical energy transformation and data interaction with 1,2 and 4 sub-systems. There is a spatial interaction with sub-system 2 and 4, But not with 1.
+
+
 ###  SUB-SYSTEM 4:
 
 |         |   SUB-SYSTEM 1 | SUB-SYSTEM 2 | SUB-SYSTEM 3 |
@@ -106,6 +114,10 @@ There is electrical energy transformation and data interaction with 2,3 and 4 su
 |Energy interaction|✅ |❎ |✅ |
 |Data Interaction|✅ |❎ | ✅|
 |Spatial Interaction|❎ |❎ |✅ |
+
+### EXPLANATION: There is no energy transformation between the other sub-systems with the fourth sub-system.
+There is electrical energy transformation and data interaction with 1 and 3 and not with sub-system 4. There is a spatial interaction with sub-system 3, But not with other systems.
+
 
 
 
