@@ -46,7 +46,7 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 
 ## FUNCTIONAL TREE:
 
-![](https://user-images.githubusercontent.com/46954034/52688195-66947900-2f7b-11e9-900e-1eb3c04a3325.JPG)
+![expo 4868465](https://user-images.githubusercontent.com/46953452/53081853-b0ec9b80-3521-11e9-9032-de45b84db151.PNG)
 
 ## GLASS BOX: ![expo7](https://user-images.githubusercontent.com/46953452/52828267-1d186b00-30ee-11e9-8303-53efd6b383aa.PNG)
 
