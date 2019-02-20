@@ -31,8 +31,8 @@
 | objective | score given  |Justification|
 |:---------:|:------------:|-------------|
 |Interaction| 5    |The movement of the target is sideways to and forth which makes quite exciting to play|
-|Entertaining|16   |Its quite entertaining to aim at 2 moving targets|
-|Cost|-6   |It may cost more because of the way of interaction|
+|Entertaining|16   |Its quite entertaining to aim at 2 or more moving targets|
+|Cost|-6   |It may cost more because of the way of interaction and the materials we use|
 |Rugged|4   |It is strong and sustainable |
 
 
@@ -40,10 +40,10 @@
 
 | objective | score given  |Justification|
 |:---------:|:------------:|-------------|
-|Interaction|    ||
-|Entertaining|   ||
-|Cost|   ||
-|Rugged|   | |
+|Interaction|   -5         |Targets are visible in only 1 directions makes the interaction very less with the system|           
+|Entertaining|       8      |Its entertaining but less compared to the refrence design             |
+|Cost         |    -6        |Its costly than the refrence design as it involves alot of mechanisms             |
+|Rugged      |      4       |             |          
 
 
 ###  Design 4
