@@ -50,10 +50,10 @@
 
 | objective | score given  |Justification|
 |:---------:|:------------:|-------------|
-|Interaction|    ||
-|Entertaining|   ||
-|Cost|   ||
-|Rugged|   | |
+|Interaction|  5  |interaction is higher because targets are hanging and in motion continuously |
+|Entertaining|8|quite entertaining compared to reference|
+|Cost|  -6 |it is bit costly compared to reference|
+|Rugged| -4  | it is not sustainable|
 
 # List of sub-systems
 ### movement
