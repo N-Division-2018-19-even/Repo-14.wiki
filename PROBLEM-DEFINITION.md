@@ -55,7 +55,7 @@
 Design a exciting gaming machine which is Interaction, entertaining, cost and rugged.
 
 ## IDENTIFY CONSTRAINTS
-1. Maximum dimensions should be 80* 80* 20 cm*cm*cm
+1. Maximum dimensions should be 30* 30* 10 cm*cm*cm
 2. Weight of the machine must not exceed more than 2-3 kg.
 3. Cost of the machine should not exceed Rs.4000.
 4. Must be made suitable to play for age of 8 years or above. 
