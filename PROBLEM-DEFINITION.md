@@ -38,17 +38,17 @@
 
 ## 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:
 
-|Goals	         | Interaction |Entertaining |cost| Rugged |Total|
+|Goals	         | Interaction |Entertaining |safe| Rugged |Total|
 |----------------|-------------|---------------|--------|--------------|-----|
 |Interaction |***          | 1  	       |   1    |    0         |2    |
 |Entertaining |   1         |  ***          |    0   |  0           |1    |
-|cost	 |0            |  1            |   ***  |    0         |1    |
+|safe	 |0            |  1            |   ***  |    0         |1    |
 |Rugged| 1  	       |  0            |1       |    ***       |2    |
 
 ## Rank of objectives in decreasing order :-
 1.	Interaction
 2.	Entertaining
-3.	cost
+3.	safe
 4.	Rugged
 
 ## PROBLEM DEFINITION (Based on objective)1.1:
