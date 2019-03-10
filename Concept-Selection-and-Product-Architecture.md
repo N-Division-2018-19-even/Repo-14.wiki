@@ -23,7 +23,8 @@
 |  Rugged    |      +    |    Datum      |   +       |     -     |
 | Score +       |    25      |          |    12      |     13     |
 | Score -       |    -6      |          |     11     |     10     |
-| Total         |     21     |          |     1     |      3    |
+| Total         |     21     |          |     1     |      03    |
+
 
 #  Justification
 ### Design 1
@@ -93,6 +94,9 @@ There is electrical energy transformation and data interaction(fallen targets mu
 
 ### Component Hierarchy:
 ![dsefsbdfabh](https://user-images.githubusercontent.com/46953452/53087516-653fef00-352d-11e9-9a7b-81af3923a6f0.PNG)
+
+
+
 
 
 
