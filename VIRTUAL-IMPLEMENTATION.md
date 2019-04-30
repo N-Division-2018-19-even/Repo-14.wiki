@@ -1,3 +1,6 @@
+## Image of 3D model:
+![3d model 1](https://user-images.githubusercontent.com/46953452/56945903-4faaff00-6b46-11e9-8aad-8754892a7095.PNG)
+
 ## FLOW CHART OF SUB SYSTEM 1:
 ![FLOW CHART-SUB SYSTEM 1](https://user-images.githubusercontent.com/46953452/56781612-5f061180-6801-11e9-9efd-d4f9dab1292f.png)
 
