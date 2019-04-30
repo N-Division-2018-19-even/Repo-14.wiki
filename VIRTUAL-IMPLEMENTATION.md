@@ -7,7 +7,7 @@
 ## CIRCUIT DIAGRAM OF SUB SYSTEM 1:
 ![SUB SYSTEM 1](https://user-images.githubusercontent.com/46953452/56781879-624dcd00-6802-11e9-9302-124c971d0643.jpeg)
  
-## CIRCUIT DIAGRAM OF SUB SYSTEM 1:
+## CIRCUIT DIAGRAM OF SUB SYSTEM 2:
 ![SUBSYSTEM 2](https://user-images.githubusercontent.com/46953452/56781900-70035280-6802-11e9-87d3-fdcd729f01a3.jpeg)
 
 
