@@ -35,7 +35,7 @@ Yes,we have gone through several DIY projects on gaming which we can modify it i
 
 | SL NO.  |  Electronic   |SL NO.  |   Mechanical  |
 | ------- | ------------- |------- | ------------- |
-|    1    |   Ardino uno  |    8    |Metal/fibre sheet|
+|    1    |   Ardino      |    8    |Metal/fibre sheet|
 |    2    |    Battery    |    9    | 	Nuts ands Bolts|
 |    3    |   Actuators   |   10    | 	Propellers|
 |    4    |   DC Motors   |   11    |Mower Pan|
