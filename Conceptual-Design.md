@@ -20,7 +20,10 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 |SENSING |  DATA |   NOTIFICATION RESPONSE|
 
 
-## BLACK BOX:  ![expo7 1](https://user-images.githubusercontent.com/46953452/52828232-f35f4400-30ed-11e9-855b-ced134bb5827.PNG)
+## BLACK BOX:  
+
+![Casdpture](https://user-images.githubusercontent.com/46953452/57369092-6686cc80-71aa-11e9-8eb7-674cd82c23a3.PNG)
+
 
 
 ## User and system interaction:
@@ -38,9 +41,11 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 
 ## FUNCTIONAL TREE:
 
-![expo 4868465](https://user-images.githubusercontent.com/46953452/53081853-b0ec9b80-3521-11e9-9032-de45b84db151.PNG)
+![Capture](https://user-images.githubusercontent.com/46953452/57368566-0a6f7880-71a9-11e9-9879-33253916039c.PNG)
 
-## GLASS BOX: ![expo7](https://user-images.githubusercontent.com/46953452/52828267-1d186b00-30ee-11e9-8303-53efd6b383aa.PNG)
+## GLASS BOX: 
+
+![expo7](https://user-images.githubusercontent.com/46953452/52828267-1d186b00-30ee-11e9-8303-53efd6b383aa.PNG)
 
 ## MORPHOLOGICAL CHART:
 
