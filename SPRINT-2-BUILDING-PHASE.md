@@ -8,7 +8,7 @@ There is no material transformation between the sub-system. There is electrical 
 
 
 
-## IMAGE OF SUB SYSTEM 1
+## IMAGE OF SUB SYSTEM 2
 ![WhatsApp Image 2019-05-08 at 11 43 29 AM](https://user-images.githubusercontent.com/46954034/57353591-9de38200-7186-11e9-89e3-fc62cbe028e0.jpeg)
 
 
