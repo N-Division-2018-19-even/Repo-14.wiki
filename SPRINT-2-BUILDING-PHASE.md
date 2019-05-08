@@ -5,6 +5,9 @@ Foam board (4mm) ,Nuts and bolts.
 ## Interaction:
 There is no material transformation between the sub-system. There is electrical energy transformation and data interaction(fallen targets must stand up within 5-7 seconds by the servo motors as commanded through Arduino.) between sub-systems . There is a spatial interaction with sub-system 1 and 2.
 ## PROGRAM :
+![S3](https://user-images.githubusercontent.com/46953452/57367752-3be74480-71a7-11e9-8402-fa3056c8c5fb.PNG)
+![S4](https://user-images.githubusercontent.com/46953452/57367759-40abf880-71a7-11e9-9164-b69906f49404.PNG)
+
 
 
 
