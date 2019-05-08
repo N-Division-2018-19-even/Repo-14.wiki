@@ -16,7 +16,7 @@
 | 6  | What kind of age group should it interact with?                         | 8 years or above| OBJECTIVE |
 | 7  | Do you want a single player game or multiplayer?                        | both single player and multiplayer| FUNCTION |
 | 8  | How do you want the machine to interact?                                | machine should quick and correct| FUNCTION |
-| 9  | Do you want any kind of notifications for start and end of game ?       | yes we want | FUNCTION |
+
 
 
 ## SOME OF THE OBSERVATIONS FROM THE LITERATURE SURVEY
