@@ -45,7 +45,8 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 
 ## GLASS BOX: 
 
-![expo7](https://user-images.githubusercontent.com/46953452/52828267-1d186b00-30ee-11e9-8303-53efd6b383aa.PNG)
+![Casdpture](https://user-images.githubusercontent.com/46953452/57369092-6686cc80-71aa-11e9-8eb7-674cd82c23a3.PNG)
+
 
 ## MORPHOLOGICAL CHART:
 
