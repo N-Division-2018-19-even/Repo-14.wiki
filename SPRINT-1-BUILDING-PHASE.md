@@ -22,7 +22,7 @@ There is electrical energy transformation and data interaction(when the target i
 
 Test 1:Failed
 
-Test 2:Failed
+Test 2:success
 
 Test 3:Passed all 3 DC motors running successfully
 
