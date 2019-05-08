@@ -9,8 +9,8 @@
 |Sl.NO|     Questions                                                           |       Answers           | Category      |
 |----|-------------------------------------------------------------------------|-------------------------|---------------|
 | 1  | What is the maximum budget available?                                   | Rs. 4000 is the maximum budget available  | CONSTRAINT  |
-| 2  | What should be the size of the game machine?                            | 80* 80* 20 cm* cm* cm   | CONSTRAINT  |
-| 3  | What is the maximum time that you want the game machine to be active?   | 2 minutes| CONSTRAINT  |
+| 2  | What should be the size of the game machine?                            | 50* 40* 20 cm* cm* cm   | CONSTRAINT  |
+| 3  | What is the maximum time that you want the game machine to be active?   | 20 minutes| CONSTRAINT  |
 | 4  | What type of experience do you want when you interact with game machine?| exciting & interesting| OBJECTIVE  |
 | 5  | Should the machine be portable or not?                                  | yes it must be portable|  OBJECTIVE |
 | 6  | What kind of age group should it interact with?                         | 8 years or above| OBJECTIVE |
@@ -55,7 +55,7 @@
 Design a exciting gaming machine which is Interaction, entertaining, cost and rugged.
 
 ## IDENTIFY CONSTRAINTS
-1. Maximum dimensions should be 30* 30* 10 cm*cm*cm
+1. Maximum dimensions should be 50* 40* 10 cm*cm*cm
 2. Weight of the machine must not exceed more than 2-3 kg.
 3. Cost of the machine should not exceed Rs.4000.
 4. Must be made suitable to play for age of 8 years or above. 
@@ -65,17 +65,14 @@ Design a exciting gaming machine which is Interaction, entertaining, cost and ru
 Design a exciting gaming machine which is Interaction, entertaining, cost and rugged. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more  2-3 kg. The machine must be made suitable to play for age of more than 8 years. 
 
 ## ESTABLISHING FUNCTIONS:
-1. It should be movable with variable speed and should sense the lights.
-2. It should be able notify the process and display the score.
-3. The machine should be able to sense the commands given by the user.
-4. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds.
-5. The targets are continuously there in a movement.
-6. Laser gun should produce intense radiation when we trigger it.
-
+1. It should be movable with speed and should sense the obstacle.
+2. The target should fall down when we hit through the  gun and it must stand after 5-7 seconds.
+3. The targets are continuously there in a movement.
+4.  gun should fire obstacle produce intense radiation
 
 
 ## PROBLEM DEFINITION VERSION 1.3:
-1.	Design a exciting gaming machine which is Interaction, entertaining, cost and rugged. Cost of the machine should not exceed more than Rs. 4000 & it should not weigh more 2-3 kg.The machine targets should be able to sense the commands given by the user and the game time limits is 2 mins. The targets should be movable with variable speed and it should be able to sense lights and notify the gaming process. The target should fall down when we hit through the laser gun and it must stand after 5-7 seconds and the radiations produced by the laser must be intense enough. 
+1.	Design a exciting gaming machine which is Interaction, entertaining, cost and rugged. Cost of the machine should not exceed more than Rs. 4000 & it should not weigh more 2-3 kg.the game time limits is 20 mins. The targets should be movable with speed and it should be able to sense obstacle . The target should fall down when we hit through the  gun and it must stand after 5-7 seconds and the obstacle produced by the gun must be intense enough. 
 
 
 
