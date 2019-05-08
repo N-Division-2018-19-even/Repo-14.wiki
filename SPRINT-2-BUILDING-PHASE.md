@@ -17,9 +17,9 @@ There is no material transformation between the sub-system. There is electrical 
 ## TESTING PHASE SPRINT
 ### Functionality test report
 
-Test 1:Failed
+Test 1:failed
 
-Test 2:Failed
+Test 2:success
 
-Test 3:Failed
+Test 3:success
 
