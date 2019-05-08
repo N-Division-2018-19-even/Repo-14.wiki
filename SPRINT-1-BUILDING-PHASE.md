@@ -9,6 +9,9 @@ Acrylic sheet of required dimensions was cut using laser cutting machine.Nuts,bo
 There is no material transformation between sub-systems.
 There is electrical energy transformation and data interaction(when the target is hit then there must be sense of obstacle by the IR sensor as commanded through the Arduino.) between sub-systems. There is a spatial interaction between sub-systems.
 ## PROGRAM :
+![S1](https://user-images.githubusercontent.com/46953452/57367483-b368a400-71a6-11e9-82b1-5b6aa9ed72ee.PNG)
+![S2](https://user-images.githubusercontent.com/46953452/57367491-b794c180-71a6-11e9-9c31-6922eb378b2c.PNG)
+
 
 
 
