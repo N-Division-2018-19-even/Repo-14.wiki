@@ -3,7 +3,7 @@
 ##  SUB SYSTEM NAME: 
    MOVEMENT
 ## FABRICATION PLAN: 
-Acrylic sheet of required dimensions was cut using laser cutting machine.Nuts,boltsand wooden board.
+Acrylic sheet of required dimensions was cut using laser cutting machine.Nuts,boltsand wooden board, nylon pipe.
 
 ## Interaction:
 There is no material transformation between sub-systems.
