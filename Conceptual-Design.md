@@ -28,12 +28,12 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 ### MOVEMENT
 | USER  | SYSTEM FUNCTIONS |
 | ------------- | ------------- |
-| <ul><li>Provide external supply</li><li>Aim the moving targets</li></ul> | <ul><li>Start of game with instructions</li><li>Motion of targets in variable speed</li></ul>   |
+| <ul><li>Provide external supply</li><li>Aim the moving targets</li></ul> | <ul><li>Start of game with instructions</li><li>Motion of targets in  speed</li></ul>   |
 
 ### SENSING
 | USER  | SYSTEM FUNCTIONS |
 | ------------- | ------------- |
-| Provide laser light   | <ul><li>Sense light</li><li>Fall of target</li></ul> <ul><li>Stand of targets</li><li>Count the score</li></ul>|
+| Provide laser light   | <ul><li>Sense light</li><li>Fall of target</li></ul> <ul><li>Stand of targets</li>|
 
 
 ## FUNCTIONAL TREE:
@@ -47,7 +47,7 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 | FUNCTION     | MEAN 1        | MEAN 2             | MEAN 3          | MEAN 4 |
 |--------------|---------------|--------------------|-----------------|--------|
 | Movement     | Belt drives   | Chain drives       | Gear drives     | Wheels |
-| Sensors      | Photo diodes  | proximity | light dependent | Photo voltaic cells |             
+| Sensors      |IR sensors  | proximity | light dependent | Photo voltaic cells |             
 
 ## DESIGN 1: ![wxpo7 2](https://user-images.githubusercontent.com/46953452/52828504-1ccc9f80-30ef-11e9-9c7f-4558f1831a7b.jpeg)
 
