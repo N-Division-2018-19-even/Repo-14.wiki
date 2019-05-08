@@ -1,0 +1,25 @@
+##  SUB SYSTEM NAME: 
+  SENSING
+## FABRICATION PLAN: 
+Foam board (4mm) ,Nuts and bolts.
+## Interaction:
+There is no material transformation between the sub-system. There is electrical energy transformation and data interaction(fallen targets must stand up within 5-7 seconds by the servo motors as commanded through Arduino.) between sub-systems . There is a spatial interaction with sub-system 1 and 2.
+## PROGRAM :
+
+
+
+## IMAGE OF SUB SYSTEM 1
+![WhatsApp Image 2019-05-08 at 11 43 29 AM](https://user-images.githubusercontent.com/46954034/57353591-9de38200-7186-11e9-89e3-fc62cbe028e0.jpeg)
+
+
+
+
+## TESTING PHASE SPRINT
+### Functionality test report
+
+Test 1:Failed
+
+Test 2:Failed
+
+Test 3:Failed
+
