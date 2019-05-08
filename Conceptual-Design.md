@@ -22,7 +22,8 @@ Design a gaming machine ,which is exciting ,user friendly ,cost efficient and en
 
 ## BLACK BOX:  
 
-![Casdpture](https://user-images.githubusercontent.com/46953452/57369092-6686cc80-71aa-11e9-8eb7-674cd82c23a3.PNG)
+![gsdg](https://user-images.githubusercontent.com/46953452/57369416-1c521b00-71ab-11e9-9287-2a989478ead6.PNG)
+
 
 
 
